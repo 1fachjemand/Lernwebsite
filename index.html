@@ -632,6 +632,8 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
   html.side-off .side{display:none}
   html.side-off .app{padding-left:84px}
 }
+.pillars.p4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:640px){.pillars.p4{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -642,7 +644,7 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
   <nav class="side-nav" id="sideNav" aria-label="Navigation">
     <a class="nav-item" href="#start" data-nav="start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path></svg><span class="grow">Start</span></a>
     <div class="side-label">Fächer</div>
-    <a class="nav-item" href="#bku-1" data-nav="bku-1"><span class="dot" style="background:var(--blue)"></span><span class="grow">BKU 1</span><span class="count">10</span></a>
+    <a class="nav-item" href="#bku-1" data-nav="bku-1"><span class="dot" style="background:var(--blue)"></span><span class="grow">BKU 1</span><span class="count">11</span></a>
     <a class="nav-item" href="#bku-2" data-nav="bku-2"><span class="dot" style="background:var(--green)"></span><span class="grow">BKU 2</span><span class="count">10</span></a>
     <a class="nav-item" href="#bku-3" data-nav="bku-3"><span class="dot" style="background:var(--pink)"></span><span class="grow">BKU 3</span><span class="count">0</span></a>
     <a class="nav-item" href="#bku-4" data-nav="bku-4"><span class="dot" style="background:var(--amber)"></span><span class="grow">BKU 4</span><span class="count">1</span></a>
@@ -3502,6 +3504,258 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
 </main>
 </div>
 
+<div class="view topicview" id="view-gender" data-topic="gender" hidden>
+  <div class="wrap crumbs"><a href="#bku-1">BKU 1</a><span aria-hidden="true">›</span><span>2. Lehrjahr</span><span aria-hidden="true">›</span><span>Gender und Sexualentwicklung</span></div>
+  <header class="hero">
+  <div class="wrap">
+    <h1>Gender und Sexualentwicklung</h1>
+  </div>
+</header>
+  <main class="wrap">
+
+<!-- ============ 1 GESCHLECHT UND GENDER ============ -->
+<section class="topic" id="gd-begriffe">
+  <div class="topic-head"><span class="code">1</span><h2>Geschlecht und Gender</h2></div>
+  <div class="dual">
+    <div class="box"><span class="tag">Biologisches Geschlecht (Sex)</span><p style="margin:0">Die <b>körperlichen Merkmale</b>: Chromosomen, Hormone, Geschlechtsorgane.</p><p class="small" style="margin:8px 0 0">Bezieht sich auf den Körper.</p></div>
+    <div class="box"><span class="tag">Gender (soziales Geschlecht)</span><p style="margin:0">Was eine Gesellschaft als <b>typisch weiblich oder männlich</b> sieht: Kleidung, Verhalten, Berufe, Rollenbilder.</p><p class="small" style="margin:8px 0 0">Erlernt durch Erziehung, Gesellschaft, Kultur. Kann sich verändern.</p></div>
+  </div>
+
+  <h3>Beispiele</h3>
+  <div class="cmp" role="table" aria-label="Biologisches Geschlecht und Gender im Vergleich">
+    <div class="row head" role="row"><div class="lab" role="columnheader"></div><div class="hd" role="columnheader">Biologisches Geschlecht</div><div class="hd" role="columnheader">Gender</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Worum geht es?</div><div>körperliche Merkmale</div><div>Erwartungen der Gesellschaft</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Beispiele</div><div>Hormone, Chromosomen, Geschlechtsorgane, Periode</div><div>«Mädchen tragen Rosa.» «Jungen spielen Fussball.» «Männer arbeiten auf dem Bau.»</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Veränderbar?</div><div>körperlich gegeben</div><div>erlernt, verändert sich mit der Zeit</div></div>
+  </div>
+
+  <h3>Weitere Begriffe</h3>
+  <div class="grid3">
+    <div class="box"><span class="tag">Geschlechtsidentität</span><p style="margin:0">Das <b>innere Wissen und Gefühl</b>, welchem Geschlecht ich mich zugehörig fühle.</p></div>
+    <div class="box"><span class="tag">Geschlechtsausdruck</span><p style="margin:0">Wie ich mein Geschlecht <b>nach aussen zeige</b>: Kleidung, Frisur, Auftreten.</p></div>
+    <div class="box"><span class="tag">Sexuelle Orientierung</span><p style="margin:0">Zu welchem Geschlecht ich mich <b>emotional oder sexuell hingezogen</b> fühle.</p></div>
+  </div>
+  <div class="tip"><b>Achtung:</b> Geschlechtsidentität und sexuelle Orientierung sind zwei verschiedene Dinge.</div>
+
+  <h3>Doing Gender und Undoing Gender</h3>
+  <div class="dual">
+    <div class="box"><span class="tag">Doing Gender</span><p style="margin:0">Geschlechterrollen werden durch <b>alltägliches Verhalten</b> immer wieder hergestellt.</p><p class="small" style="margin:8px 0 0">Kita: Ein Junge will mit Puppen spielen. Die Betreuungsperson sagt: «Jungen spielen doch nicht mit Puppen.»</p></div>
+    <div class="box"><span class="tag">Undoing Gender</span><p style="margin:0">Bestehende Geschlechterrollen werden <b>hinterfragt und aufgelöst</b>.</p><p class="small" style="margin:8px 0 0">Kita: Alle Kinder dürfen mit Puppen, Autos und Bausteinen spielen.</p></div>
+  </div>
+
+  <div class="task" data-topic="gd-begriffe"></div>
+</section>
+
+<!-- ============ 2 STEREOTYPE UND ERZIEHUNG ============ -->
+<section class="topic fam" id="gd-erziehung">
+  <div class="topic-head"><span class="code">2</span><h2>Geschlechterbewusste Erziehung</h2></div>
+  <div class="def"><p style="margin:0"><b>Geschlechterbewusste Erziehung</b> heisst: Jedes Kind darf sich nach seinen <b>Interessen und Bedürfnissen</b> entwickeln und wird nicht durch Geschlechterrollen eingeschränkt.</p></div>
+
+  <h3>Stereotyp oder Vorurteil?</h3>
+  <div class="dual">
+    <div class="box"><span class="tag">Geschlechterstereotyp</span><p style="margin:0">Eine <b>vereinfachte Vorstellung</b>, wie Mädchen und Jungen angeblich sind.</p><p class="small" style="margin:8px 0 0">«Mädchen sind ruhig und lieb.» «Jungen sind wild und stark.»</p></div>
+    <div class="box"><span class="tag">Vorurteil</span><p style="margin:0">Eine <b>voreilige, wenig reflektierte</b> Verallgemeinerung, oft <b>abwertend</b> und mit negativen Gefühlen.</p><p class="small" style="margin:8px 0 0">«Jungen können sich nicht um Babys kümmern.»</p></div>
+  </div>
+
+  <h3>Die vier Säulen der geschlechterbewussten Erziehung</h3>
+  <div class="temple" role="img" aria-label="Vier Säulen: Personalkonzept, Raumkonzept, Pädagogik, Bildungs- und Erziehungspartnerschaft">
+    <div class="roof">Geschlechterbewusste Erziehung</div>
+    <div class="pillars p4">
+      <div class="pillar"><b>Personal&shy;konzept</b><span>Team: Frauen und Männer arbeiten gemeinsam, Männer wickeln und trösten auch.</span><span class="mk">Team</span></div>
+      <div class="pillar"><b>Raum&shy;konzept</b><span>Alle Spielecken sind für alle offen, Bücher zeigen verschiedene Familien und Berufe.</span><span class="mk">Räume</span></div>
+      <div class="pillar"><b>Pädagogik</b><span>Alle Gefühle zulassen, Fähigkeiten loben statt Aussehen, «Kinder» sagen.</span><span class="mk">Umgang</span></div>
+      <div class="pillar"><b>Bildungs- und Erziehungs&shy;partnerschaft</b><span>Haltung der Kita erklären, Gespräch suchen, Werte der Familien respektieren.</span><span class="mk">Eltern</span></div>
+    </div>
+  </div>
+  <div class="tip"><b>Merkhilfe:</b> Team, Räume, Umgang, Eltern.</div>
+
+  <h3>Stereotype im Kita-Alltag auflösen</h3>
+  <div class="cmp" role="table" aria-label="Situationen und Alternativen">
+    <div class="row head" role="row"><div class="lab" role="columnheader"></div><div class="hd" role="columnheader">Situation</div><div class="hd" role="columnheader">Alternative als FaBe</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Puppen</div><div>Ein Junge denkt, Puppen seien nur für Mädchen.</div><div>Ihn zum gemeinsamen Rollenspiel einladen.</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Autos</div><div>Ein Mädchen darf nicht mit Autos spielen.</div><div>Zeigen: Alle Spielsachen sind für alle da.</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Weinen</div><div>Ein Junge weint und wird ausgelacht.</div><div>Zeigen, dass alle Gefühle erlaubt sind.</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Aufräumen</div><div>Immer helfen die Mädchen.</div><div>Aufgaben gerecht unter allen verteilen.</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Wickeln</div><div>Nur Frauen wickeln.</div><div>Männer bei Pflege und Betreuung einbeziehen.</div></div>
+  </div>
+  <div class="tip"><b>Wichtig:</b> Kinder werden nicht gezwungen. Es geht darum, neue Möglichkeiten zu zeigen, ohne ihre Interessen abzuwerten.</div>
+
+  <div class="task" data-topic="gd-erziehung"></div>
+</section>
+
+<!-- ============ 3 FREUD ============ -->
+<section class="topic bez" id="gd-freud">
+  <div class="topic-head"><span class="code">3</span><h2>Sexualentwicklung nach Freud</h2></div>
+  <div class="def"><p style="margin:0"><b>Sexualität</b> ist viel mehr als Geschlechtsverkehr. Sie gehört <b>von Geburt an</b> zur Entwicklung: Körperwahrnehmung, Gefühle, Nähe, Zärtlichkeit, Beziehungen, Körpererkundung.</p></div>
+
+  <h3>Kindliche und erwachsene Sexualität</h3>
+  <div class="cmp" role="table" aria-label="Kindliche und erwachsene Sexualität im Vergleich">
+    <div class="row head" role="row"><div class="lab" role="columnheader"></div><div class="hd" role="columnheader">Kinder</div><div class="hd" role="columnheader">Erwachsene</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Art</div><div>unbefangen, spielerisch, neugierig</div><div>bewusst und gezielt</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Ausrichtung</div><div>erkunden den eigenen Körper</div><div>oft auf eine andere Person ausgerichtet</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Lust</div><div>dient auch zur Beruhigung</div><div>Erregung kann im Vordergrund stehen</div></div>
+    <div class="row" role="row"><div class="lab" role="rowheader">Zärtlichkeit</div><div>nicht klar von Sexualität getrennt</div><div>wird unterschieden</div></div>
+  </div>
+  <div class="tip"><b>Merke:</b> Kindliche Sexualität ist nicht mit erwachsener Sexualität gleichzusetzen.</div>
+
+  <h3>Die fünf Phasen nach Sigmund Freud</h3>
+  <p>In jeder Phase steht eine andere Körperzone als Lustquelle im Mittelpunkt.</p>
+  <ol class="timeline n5" aria-label="Fünf Phasen nach Freud">
+    <li data-n="1"><b>Oral</b><span>1. Lebensjahr · Mund, Saugen</span></li>
+    <li data-n="2"><b>Anal</b><span>2. Lebensjahr · Ausscheidungen, Selbstständigkeit</span></li>
+    <li data-n="3"><b>Phallisch</b><span>3–5 Jahre · Geschlechtsorgane, Doktorspiele</span></li>
+    <li data-n="4"><b>Latenz</b><span>6–12 Jahre · Freundschaften</span></li>
+    <li data-n="5"><b>Genital</b><span>Jugendalter · Pubertät</span></li>
+  </ol>
+  <div class="tip"><b>Gut zu wissen:</b> Freuds Theorie ist über 100 Jahre alt und wird teilweise kritisiert. Sie hilft aber, das Verhalten von Kindern einzuordnen.</div>
+
+  <h3>Was heisst das für die FaBe?</h3>
+  <div class="tblwrap"><table class="tbl">
+    <thead><tr><th>Phase</th><th>Beispiel</th><th>Das mache ich</th></tr></thead>
+    <tbody>
+      <tr><th>Oral</th><td>Ein Baby nimmt ständig die Finger in den Mund.</td><td>Nähe, Geborgenheit und viel Körperkontakt geben, beim Wickeln und Baden liebevoll begleiten.</td></tr>
+      <tr><th>Anal</th><td>Ein Kind will alleine aufs Töpfchen und sagt ständig «Nein».</td><td>Selbstständigkeit ermöglichen, keinen Druck beim Sauberwerden, Scham respektieren.</td></tr>
+      <tr><th>Phallisch</th><td>Ein Kind fragt beim Wickeln: «Warum hat Mia keinen Penis?»</td><td>Ehrlich und altersgerecht antworten, Körperteile korrekt benennen, Doktorspiele mit Regeln begleiten.</td></tr>
+      <tr><th>Latenz</th><td>Ein 8-jähriges Mädchen spielt im Hort vor allem mit Freundinnen.</td><td>Freundschaften unterstützen, Gefühle ernst nehmen, Privatsphäre respektieren.</td></tr>
+      <tr><th>Genital</th><td>Ein Jugendlicher verliebt sich zum ersten Mal.</td><td>Ernst nehmen, Privatsphäre respektieren, offen und wertschätzend sein.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Schnelltest: Welche Phase?</h3>
+  <div class="quiz" data-quiz="gd_freud"></div>
+
+  <div class="task" data-topic="gd-freud"></div>
+</section>
+
+<!-- ============ 4 DOKTORSPIELE ============ -->
+<section class="topic txt" id="gd-doktor">
+  <div class="topic-head"><span class="code">4</span><h2>Doktorspiele begleiten</h2></div>
+  <p class="lead">Doktorspiele entstehen meist aus <b>Neugier</b>: Kinder wollen ihren Körper und den Körper anderer kennenlernen.</p>
+
+  <h3>Regeln für Doktorspiele</h3>
+  <ol class="numlist">
+    <li>Jedes Kind entscheidet selbst, ob und mit wem es spielt.</li>
+    <li>Alle fühlen sich wohl.</li>
+    <li>Niemand tut einem anderen Kind weh.</li>
+    <li>Nichts wird in Körperöffnungen gesteckt.</li>
+    <li>Ein «Nein» oder «Stopp» gilt immer.</li>
+    <li>Ältere Kinder, Jugendliche und Erwachsene machen nicht mit.</li>
+    <li>Hilfe holen ist kein Petzen.</li>
+  </ol>
+
+  <h3>So verhalte ich mich</h3>
+  <ul class="tight">
+    <li>Ruhig und professionell bleiben.</li>
+    <li>Kinder nicht beschämen oder bestrafen.</li>
+    <li>Neugier wahrnehmen und nicht falsch interpretieren.</li>
+    <li>Altersgerechte Sprache, Grenzen und Scham respektieren.</li>
+    <li>Verlässliche Ansprechperson sein und mit den Eltern zusammenarbeiten.</li>
+  </ul>
+
+  <h3>Wann greife ich ein?</h3>
+  <div class="dual">
+    <div class="box"><span class="tag">Eingreifen, wenn …</span><ul class="tight" style="margin:0">
+      <li>ein Kind Druck auf ein anderes ausübt,</li>
+      <li>ein Kind nicht mitmachen will,</li>
+      <li>ein Kind weint, sich wehrt oder Angst hat,</li>
+      <li>ein grosser Alters- oder Entwicklungsunterschied besteht,</li>
+      <li>Kinder sexuelle Handlungen wie Erwachsene zeigen.</li>
+    </ul></div>
+    <div class="box"><span class="tag">Dann mache ich das</span><ol class="tight" style="margin:0">
+      <li>Ruhig eingreifen.</li>
+      <li>Die Kinder trennen.</li>
+      <li>Trösten, nicht beschämen.</li>
+      <li>Die Gruppenleitung informieren.</li>
+      <li>Das Schutzkonzept des Betriebs beachten.</li>
+    </ol></div>
+  </div>
+  <div class="tip"><b>Wichtig:</b> Beobachtungen sachlich festhalten und die Schutz- und Meldewege des Betriebs einhalten.</div>
+
+  <div class="task" data-topic="gd-doktor"></div>
+</section>
+
+<!-- ============ 5 ORIENTIERUNG ============ -->
+<section class="topic" id="gd-orientierung">
+  <div class="topic-head"><span class="code">5</span><h2>Sexuelle Identität und Orientierung</h2></div>
+  <p>Die <b>sexuelle Identität</b> hat vier Bereiche:</p>
+  <ol class="numlist">
+    <li><span><b>Biologisches Geschlecht:</b> körperliche Merkmale</span></li>
+    <li><span><b>Psychisches Geschlecht:</b> Wie fühle ich mich? (weiblich, männlich, divers)</span></li>
+    <li><span><b>Soziales Geschlecht (Gender):</b> Erwartungen der Gesellschaft</span></li>
+    <li><span><b>Sexuelle Orientierung:</b> Zu wem fühle ich mich hingezogen?</span></li>
+  </ol>
+
+  <h3>Sexuelle Orientierungen</h3>
+  <div class="fam-cards">
+    <div class="fcard"><h4>Heterosexualität</h4><p>Anziehung zu einem anderen Geschlecht.</p></div>
+    <div class="fcard"><h4>Homosexualität</h4><p>Anziehung zum gleichen Geschlecht.</p></div>
+    <div class="fcard"><h4>Bisexualität</h4><p>Anziehung zu Männern und Frauen.</p></div>
+    <div class="fcard"><h4>Pansexualität</h4><p>Anziehung unabhängig von Geschlecht oder Geschlechtsidentität.</p></div>
+    <div class="fcard"><h4>Asexualität</h4><p>Keine oder wenig sexuelle Anziehung.</p></div>
+    <div class="fcard"><h4>Demisexualität</h4><p>Anziehung meist erst bei einer starken emotionalen Verbindung.</p></div>
+  </div>
+
+  <h3>Nicht verwechseln</h3>
+  <div class="dual">
+    <div class="box"><span class="tag">Transgender</span><p style="margin:0">Die Geschlechtsidentität stimmt <b>nicht</b> mit dem bei der Geburt zugewiesenen Geschlecht überein. Das ist <b>keine sexuelle Orientierung</b>.</p></div>
+    <div class="box"><span class="tag">Polyamorie</span><p style="margin:0">Mehrere romantische Beziehungen gleichzeitig. Alle wissen davon und sind einverstanden.</p></div>
+  </div>
+  <div class="tip"><b>Merke:</b> Geschlechtsidentität = <b>Wer bin ich?</b> Sexuelle Orientierung = <b>Zu wem fühle ich mich hingezogen?</b> Die Orientierung entsteht nicht durch Erziehung oder Doktorspiele.</div>
+
+  <div class="task" data-topic="gd-orientierung"></div>
+</section>
+
+<!-- ============ 6 SPORKEN ============ -->
+<section class="topic fam" id="gd-sporken">
+  <div class="topic-head"><span class="code">6</span><h2>Drei-Kreis-Modell nach Sporken</h2></div>
+  <p>Nach Paul Sporken besteht Sexualität aus <b>drei Bereichen</b>, die wie Kreise ineinander liegen.</p>
+  <svg class="figsvg" viewBox="0 0 560 380" role="img" aria-label="Drei Kreise ineinander: aussen Geschlechtlichkeit im Alltag, Mitte Nähe und Zärtlichkeit, innen Intimität und Geschlechtsakt">
+    <circle class="c2" cx="280" cy="190" r="180"></circle>
+    <circle class="c1" cx="280" cy="190" r="118"></circle>
+    <circle class="c3" cx="280" cy="190" r="56"></circle>
+    <text class="k2" x="280" y="40" text-anchor="middle">Äusserer Bereich</text>
+    <text class="tM" x="280" y="60" text-anchor="middle">Geschlechtlichkeit im Alltag</text>
+    <text class="k1" x="280" y="100" text-anchor="middle">Mittlerer Bereich</text>
+    <text class="tM" x="280" y="120" text-anchor="middle">Nähe und Zärtlichkeit</text>
+    <text class="k3" x="280" y="180" text-anchor="middle">Innerer</text>
+    <text class="k3" x="280" y="198" text-anchor="middle">Bereich</text>
+    <text class="tM" x="280" y="216" text-anchor="middle">Intimität</text>
+  </svg>
+
+  <h3>Die drei Bereiche</h3>
+  <div class="tblwrap"><table class="tbl">
+    <thead><tr><th>Bereich</th><th>Dazu gehört</th><th>Beispiel in der Kita</th></tr></thead>
+    <tbody>
+      <tr><th>Äusserer</th><td>Geschlechtsidentität, Kleidung, Körperpflege, Auftreten</td><td>Ein Kind möchte ein Kleid tragen. Ich akzeptiere das.</td></tr>
+      <tr><th>Mittlerer</th><td>Kuscheln, Umarmen, Streicheln, Geborgenheit, körperliche Nähe</td><td>Ein trauriges Kind will auf meinen Schoss. Ich biete Trost an, wenn es das möchte.</td></tr>
+      <tr><th>Innerer</th><td>Intimität, genitale Lust, Geschlechtsakt</td><td>Gehört zur privaten Sexualität.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tip"><b>Wichtig für die FaBe:</b> Ich begleite Kinder im <b>äusseren und mittleren</b> Bereich. Der innere Bereich gehört nie zur professionellen Beziehung.</div>
+
+  <div class="task" data-topic="gd-sporken"></div>
+</section>
+
+<!-- ============ SELBSTTEST ============ -->
+<section class="topic test" id="gd-selbsttest">
+  <div class="topic-head"><span class="code">7</span><h2>Selbsttest</h2></div>
+  <p>Antworte zuerst im Kopf oder laut, dann tippe auf die Frage.</p>
+  <button class="kbtn closeAll" type="button">Alle wieder zuklappen</button>
+  <details class="card"><summary>Was ist der Unterschied zwischen Geschlecht und Gender?</summary><div class="ans">Biologisches Geschlecht = körperliche Merkmale. Gender = gesellschaftliche Erwartungen und Rollenbilder, die mit einem Geschlecht verbunden werden.</div></details>
+  <details class="card"><summary>Was ist der Unterschied zwischen Doing und Undoing Gender?</summary><div class="ans">Doing Gender: Geschlechterrollen werden im Alltag immer wieder hergestellt. Undoing Gender: Sie werden hinterfragt und aufgelöst.</div></details>
+  <details class="card"><summary>Stereotyp oder Vorurteil: Was ist der Unterschied?</summary><div class="ans">Stereotyp = vereinfachte Vorstellung. Vorurteil = voreilige, häufig negative Bewertung.</div></details>
+  <details class="card"><summary>Was bedeutet geschlechterbewusste Erziehung?</summary><div class="ans">Kinder dürfen sich unabhängig vom Geschlecht nach ihren Interessen und Bedürfnissen entwickeln und werden nicht durch Rollenbilder eingeschränkt.</div></details>
+  <details class="card"><summary>Nenne die vier Säulen der geschlechterbewussten Erziehung.</summary><div class="ans">Personalkonzept (Team), Raumkonzept (Räume), Pädagogik (Umgang mit Kindern), Bildungs- und Erziehungspartnerschaft (Eltern).</div></details>
+  <details class="card"><summary>Nenne die fünf Phasen nach Freud.</summary><div class="ans">Oral, anal, phallisch, Latenz, genital.</div></details>
+  <details class="card"><summary>Wie unterscheidet sich kindliche von erwachsener Sexualität?</summary><div class="ans">Kindliche Sexualität ist spielerisch, neugierig und unbefangen. Erwachsene Sexualität ist bewusster und häufig auf eine andere Person ausgerichtet.</div></details>
+  <details class="card"><summary>Wie begleitest du Doktorspiele?</summary><div class="ans">Ruhig bleiben, nicht beschämen, darauf achten, dass alle freiwillig mitmachen, klare Regeln vermitteln und bei Grenzverletzungen eingreifen.</div></details>
+  <details class="card"><summary>Nenne drei sexuelle Orientierungen und erkläre sie.</summary><div class="ans">Zum Beispiel: Heterosexualität (Anziehung zu einem anderen Geschlecht), Homosexualität (zum gleichen Geschlecht), Bisexualität (zu Männern und Frauen).</div></details>
+  <details class="card"><summary>Ist Transgender eine sexuelle Orientierung?</summary><div class="ans">Nein. Transgender betrifft die Geschlechtsidentität (Wer bin ich?), nicht die Orientierung (Zu wem fühle ich mich hingezogen?).</div></details>
+  <details class="card"><summary>Was sind die drei Bereiche des Sporken-Modells?</summary><div class="ans">Äusserer Bereich: Geschlechtlichkeit im Alltag. Mittlerer Bereich: Nähe und Zärtlichkeit. Innerer Bereich: Intimität und Geschlechtsakt.</div></details>
+</section>
+
+</main>
+</div>
 <div class="view topicview" id="view-bku4-repetition" data-topic="bku4-repetition" hidden>
   <div class="wrap crumbs"><a href="#bku-4">BKU 4</a><span aria-hidden="true">›</span><span>Repetitionsprüfung 1. Lehrjahr</span></div>
   <header class="hero">
@@ -4019,6 +4273,17 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
         ["Weil die Eltern eines Kindes Ärzte sind, hält Markus das Kind für besonders klug.", ["h"], "Halo-Effekt: Ein Merkmal überstrahlt den ganzen Eindruck."]
       ]
     },
+    gd_freud: {
+      opts: [["o","Oral"],["a","Anal"],["p","Phallisch"],["l","Latenz"],["g","Genital"]],
+      hint: "Noch nicht. Überleg: Mund, Ausscheidungen, Geschlechtsorgane, Freundschaften oder Pubertät?",
+      items: [
+        ["Ein Baby nimmt ständig seine Finger in den Mund.", ["o"], "Oral, 1. Lebensjahr: Der Mund ist die wichtigste Lustquelle."],
+        ["Ein Kind will alleine aufs Töpfchen und sagt ständig «Nein».", ["a"], "Anal, 2. Lebensjahr: Ausscheidungen und Selbstständigkeit."],
+        ["Zwei Vierjährige spielen Doktor und schauen sich die Körper an.", ["p"], "Phallisch, 3 bis 5 Jahre: Interesse an den Geschlechtsorganen."],
+        ["Ein achtjähriges Mädchen spielt im Hort fast nur mit seinen Freundinnen.", ["l"], "Latenz, 6 bis 12 Jahre: Freundschaften stehen im Vordergrund."],
+        ["Ein Jugendlicher verliebt sich zum ersten Mal.", ["g"], "Genital, Jugendalter: Pubertät und Beziehungen."]
+      ]
+    },
     bw_motorik: {
       opts: [["g","Grobmotorik"],["f","Feinmotorik"]],
       hint: "Noch nicht. Bewegt sich der ganze Körper mit grossen Muskeln oder arbeiten vor allem Hände und Finger gezielt?",
@@ -4076,7 +4341,7 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
 /* ---------- Navigation ---------- */
 (function(){
   var SUBJ = [
-    {id:"bku-1", name:"BKU 1", color:"var(--blue)", topics:["berufsidentitaet","stress","datenschutz","beziehungsnetz","gruppen","kommunikation","planen","teamarbeit","sitzungen","reflexion-familie-beziehungen"]},
+    {id:"bku-1", name:"BKU 1", color:"var(--blue)", topics:["gender","berufsidentitaet","stress","datenschutz","beziehungsnetz","gruppen","kommunikation","planen","teamarbeit","sitzungen","reflexion-familie-beziehungen"]},
     {id:"bku-2", name:"BKU 2", color:"var(--green)", topics:["betreuungsalltag","uebergaenge","beziehungen-gestalten","pflege","essen","entwicklung","identitaet","beobachten","bewegung","raumgestaltung"]},
     {id:"bku-3", name:"BKU 3", color:"var(--pink)", topics:[]},
     {id:"bku-4", name:"BKU 4", color:"var(--amber)", topics:["bku4-repetition"]},
@@ -4086,6 +4351,7 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
     "reflexion-familie-beziehungen": {subj:"bku-1", title:"Reflexion, Familie, Beziehungen", extra:"Aufgaben · Selbsttest · Notizen"},
     "steuern": {subj:"abu", title:"Steuern", extra:"Aufgaben · Rechner · Selbsttest"},
     "diagramme": {subj:"abu", title:"Diagramme", extra:"Aufgaben · Schnelltest · Selbsttest"},
+    "gender": {subj:"bku-1", title:"Gender und Sexualentwicklung", extra:"LS 2.6 · Aufgaben · Schnelltest · Selbsttest"},
     "bku4-repetition": {subj:"bku-4", title:"Repetitionsprüfung 1. Lehrjahr", extra:"6 Themen · Aufgaben · Selbsttest"},
     "betreuungsalltag": {subj:"bku-2", year:1, title:"Betreuungsalltag gestalten", extra:"LS 1.01 · Aufgaben · Selbsttest"},
     "uebergaenge": {subj:"bku-2", year:1, title:"Übergänge gestalten", extra:"LS 1.02 · Aufgaben · Selbsttest"},
@@ -5261,6 +5527,63 @@ a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
     ]
   });
   Object.assign(TITLES, {"rep-beduerfnisse":"BKU 4 Repetitionsprüfung, Bedürfnisse und Rituale", "rep-uebergaenge":"BKU 4 Repetitionsprüfung, Übergänge", "rep-pflege":"BKU 4 Repetitionsprüfung, Pflege nach Emmi Pikler", "rep-erikson":"BKU 4 Repetitionsprüfung, Entwicklung nach Erikson", "rep-identitaet":"BKU 4 Repetitionsprüfung, Identität und Erziehung", "rep-privat":"BKU 4 Repetitionsprüfung, Privatsphäre, Rückzug und Schlaf"});
+  Object.assign(TASKS, {
+    "gd-begriffe": [
+      {k:"K1", q:"Was beschreibt das biologische Geschlecht?",
+       ref:"Die körperlichen Merkmale eines Menschen, z. B. Chromosomen, Hormone und Geschlechtsorgane."},
+      {k:"K2", q:"Erkläre den Unterschied zwischen Geschlecht und Gender.",
+       ref:"Geschlecht = körperliche Merkmale. Gender = was eine Gesellschaft als typisch weiblich oder männlich sieht (Kleidung, Verhalten, Berufe, Rollenbilder). Gender ist erlernt und kann sich verändern."},
+      {k:"K2", q:"Was ist der Unterschied zwischen Geschlechtsidentität und sexueller Orientierung?",
+       ref:"Geschlechtsidentität: welchem Geschlecht ich mich zugehörig fühle (Wer bin ich?). Sexuelle Orientierung: zu wem ich mich hingezogen fühle."},
+      {k:"K3", q:"Eine Betreuerin sagt zu einem Jungen: «Jungen spielen doch nicht mit Puppen.» Ist das Doing oder Undoing Gender?",
+       ref:"Doing Gender: Durch diesen Satz wird eine Geschlechterrolle im Alltag hergestellt. Undoing Gender wäre: Alle Kinder dürfen mit Puppen spielen."}
+    ],
+    "gd-erziehung": [
+      {k:"K2", q:"Was ist der Unterschied zwischen einem Stereotyp und einem Vorurteil?",
+       ref:"Stereotyp = vereinfachte Vorstellung, wie Mädchen oder Jungen angeblich sind. Vorurteil = voreilige, wenig reflektierte und häufig negative Bewertung."},
+      {k:"K1", q:"Nenne die vier Säulen der geschlechterbewussten Erziehung.",
+       ref:"Personalkonzept (Team), Raumkonzept (Räume und Material), Pädagogik (Umgang mit Kindern), Bildungs- und Erziehungspartnerschaft (Eltern)."},
+      {k:"K3", q:"Ein Junge weint und andere Kinder lachen ihn aus. Wie reagierst du?",
+       ref:"Ich zeige, dass alle Gefühle erlaubt sind, auch bei Jungen, tröste ihn und spreche mit den Kindern darüber. Säule Pädagogik.", indiv:true},
+      {k:"K3", q:"Nenne ein Beispiel, wie das Raumkonzept Stereotype abbaut.",
+       ref:"Zum Beispiel: Alle Spielecken sind für alle Kinder offen, Jungen spielen in der Puppenecke, Mädchen mit Autos und Werkzeug, Bücher zeigen verschiedene Familien und Berufe.", indiv:true}
+    ],
+    "gd-freud": [
+      {k:"K1", q:"Nenne die fünf Phasen nach Freud in der richtigen Reihenfolge.",
+       ref:"Orale, anale, phallische Phase, Latenzphase, genitale Phase."},
+      {k:"K2", q:"Nenne zwei Unterschiede zwischen kindlicher und erwachsener Sexualität.",
+       ref:"Zum Beispiel: Kinder sind unbefangen, spielerisch und neugierig, Erwachsene bewusst und gezielt. Kinder erkunden den eigenen Körper, Erwachsene sind oft auf eine andere Person ausgerichtet. Bei Kindern dient Lust auch der Beruhigung. Zwei reichen."},
+      {k:"K3", q:"Ein Kind fragt beim Wickeln: «Warum hat Mia keinen Penis?» Welche Phase ist das, und wie antwortest du?",
+       ref:"Phallische Phase (3 bis 5 Jahre). Ich antworte ruhig, ehrlich und altersgerecht und benenne die Körperteile korrekt, z. B. «Mia ist ein Mädchen, sie hat eine Vulva.»"},
+      {k:"K2", q:"Was ist für die FaBe in der analen Phase wichtig?",
+       ref:"Selbstständigkeit ermöglichen, beim Toilettengang unterstützen, keinen Druck beim Sauberwerden machen und Scham respektieren."}
+    ],
+    "gd-doktor": [
+      {k:"K1", q:"Nenne drei Regeln für Doktorspiele.",
+       ref:"Zum Beispiel: Jedes Kind entscheidet selbst, alle fühlen sich wohl, niemand tut weh, nichts in Körperöffnungen, ein Nein gilt immer, Ältere und Erwachsene machen nicht mit, Hilfe holen ist kein Petzen. Drei reichen."},
+      {k:"K2", q:"Nenne zwei Situationen, in denen du bei Doktorspielen eingreifen musst.",
+       ref:"Zum Beispiel: ein Kind übt Druck aus, ein Kind will nicht mitmachen, ein Kind weint oder hat Angst, grosser Alters- oder Entwicklungsunterschied, Handlungen wie bei Erwachsenen. Zwei reichen."},
+      {k:"K3", q:"Du siehst zwei Vierjährige bei einem Doktorspiel. Eines will aufhören, das andere hört nicht auf. Was machst du?",
+       ref:"Ruhig eingreifen, die Kinder trennen, beide trösten und nicht beschämen, die Gruppenleitung informieren und das Schutzkonzept beachten. Beobachtung sachlich festhalten."}
+    ],
+    "gd-orientierung": [
+      {k:"K1", q:"Nenne die vier Bereiche der sexuellen Identität.",
+       ref:"Biologisches Geschlecht, psychisches Geschlecht, soziales Geschlecht (Gender), sexuelle Orientierung."},
+      {k:"K2", q:"Nenne drei sexuelle Orientierungen und erkläre sie kurz.",
+       ref:"Zum Beispiel: Heterosexualität (anderes Geschlecht), Homosexualität (gleiches Geschlecht), Bisexualität (Männer und Frauen), Pansexualität (unabhängig vom Geschlecht), Asexualität (keine oder wenig Anziehung), Demisexualität (erst bei starker emotionaler Verbindung). Drei reichen."},
+      {k:"K2", q:"Ist Transgender eine sexuelle Orientierung? Begründe kurz.",
+       ref:"Nein. Transgender heisst, die Geschlechtsidentität stimmt nicht mit dem bei der Geburt zugewiesenen Geschlecht überein. Es geht um «Wer bin ich?», nicht um «Zu wem fühle ich mich hingezogen?»."}
+    ],
+    "gd-sporken": [
+      {k:"K1", q:"Nenne die drei Bereiche des Drei-Kreis-Modells nach Sporken.",
+       ref:"Äusserer Bereich (Geschlechtlichkeit im Alltag), mittlerer Bereich (Nähe und Zärtlichkeit), innerer Bereich (Intimität und Geschlechtsakt)."},
+      {k:"K3", q:"Ein trauriges Kind möchte auf deinen Schoss. Zu welchem Bereich gehört das?",
+       ref:"Zum mittleren Bereich (Nähe und Zärtlichkeit). Ich biete Trost und Nähe an, wenn das Kind es möchte."},
+      {k:"K2", q:"In welchen Bereichen begleitet die FaBe die Kinder?",
+       ref:"Im äusseren und im mittleren Bereich. Der innere Bereich gehört nie zur professionellen Beziehung."}
+    ]
+  });
+  Object.assign(TITLES, {"gd-begriffe":"BKU 1, Gender: Geschlecht und Gender", "gd-erziehung":"BKU 1, Gender: geschlechterbewusste Erziehung", "gd-freud":"BKU 1, Sexualentwicklung nach Freud (LS 2.6)", "gd-doktor":"BKU 1, Doktorspiele begleiten (LS 2.6)", "gd-orientierung":"BKU 1, sexuelle Identität und Orientierung (LS 2.6)", "gd-sporken":"BKU 1, Drei-Kreis-Modell nach Sporken (LS 2.6)"});
 var LABELS_UNUSED = null;
   function el(tag, cls, text){
     var e = document.createElement(tag);
@@ -5335,6 +5658,12 @@ var LABELS_UNUSED = null;
 <script>
 /* ---------- Neuer Aufbau: Daten ---------- */
 window.LD_KEY = {
+  "gd-begriffe": ["<b>Geschlecht</b> = körperliche Merkmale. <b>Gender</b> = gesellschaftliche Rollenbilder, erlernt.", "<b>Geschlechtsidentität</b> ≠ <b>sexuelle Orientierung</b>.", "<b>Doing Gender</b> stellt Rollen her, <b>Undoing Gender</b> löst sie auf."],
+  "gd-erziehung": ["<b>Stereotyp</b> = vereinfachte Vorstellung. <b>Vorurteil</b> = voreilige, oft negative Bewertung.", "<b>4 Säulen</b>: Personal, Räume, Pädagogik, Eltern.", "Neue Möglichkeiten zeigen, <b>nicht zwingen</b>."],
+  "gd-freud": ["Kindliche Sexualität ist <b>spielerisch und neugierig</b>, nicht wie bei Erwachsenen.", "Freud: <b>oral, anal, phallisch, Latenz, genital</b>.", "Fragen <b>ehrlich und altersgerecht</b> beantworten."],
+  "gd-doktor": ["Doktorspiele entstehen aus <b>Neugier</b>.", "Regeln: freiwillig, niemand tut weh, <b>Nein gilt immer</b>.", "Bei Druck oder Angst: <b>ruhig eingreifen</b>, Gruppenleitung informieren."],
+  "gd-orientierung": ["Sexuelle Identität: <b>biologisch, psychisch, sozial, Orientierung</b>.", "Orientierungen: hetero, homo, bi, pan, a, demi.", "<b>Transgender</b> ist keine Orientierung."],
+  "gd-sporken": ["<b>Drei Kreise</b>: aussen Geschlechtlichkeit, Mitte Nähe, innen Intimität.", "Die FaBe begleitet <b>aussen und in der Mitte</b>.", "Der innere Bereich gehört <b>nie</b> zur Arbeit."],
   "rfb-reflexion": ["<b>Reflexion</b> = bewusst über mein Handeln, Denken und Fühlen nachdenken, um daraus zu lernen.", "<b>Selbst-</b> und <b>Fremdeinschätzung</b> zusammen ergeben ein vollständiges Bild.", "Methoden: <b>Gibbs-Kreis</b> (6 Phasen), <b>Johari-Fenster</b> (4 Bereiche), <b>Feedbackregeln</b>."],
   "rfb-familie": ["<b>5 Säulen der Identität</b> (Petzold): Leiblichkeit, soziales Netzwerk, Arbeit und Leistung, materielle Sicherheit, Werte und Normen.", "<b>Geschlechterrolle</b> = Erwartungen an ein Geschlecht, erlernt und veränderbar.", "<b>6 Familienformen</b> und <b>6 Familienphasen</b>."],
   "rfb-beziehungen": ["<b>Beziehung</b> = wechselseitige Verbindung, man nimmt sich wahr und beeinflusst sich.", "Sichere Beziehungen sind die <b>Grundlage</b>, damit Kinder sich wohlfühlen und lernen.", "<b>Privat</b> vs. <b>professionell</b>: gewählt, freiwillig, Dauer, Nähe/Distanz, Hierarchie, Abhängigkeit."],
@@ -5432,6 +5761,13 @@ window.LD_KEY = {
 };
 
 window.LD_GOALS = {
+  "gender": {items: [
+    ["die Begriffe Geschlecht und Gender unterscheiden und erklären.", "gd-begriffe"],
+    ["Alternativen zu Geschlechterstereotypen aufzeigen.", "gd-erziehung"],
+    ["die psychosexuelle Entwicklung nach Freud erklären und für den Kita-Alltag verstehen.", "gd-freud"],
+    ["unterschiedliche Arten der Sexualität erklären.", "gd-orientierung"],
+    ["das Drei-Kreis-Modell nach Sporken erklären und Beispiele nennen.", "gd-sporken"]
+  ]},
   "reflexion-familie-beziehungen": {items: [
     ["den Begriff Reflexion definieren und Selbst- und Fremdeinschätzung unterscheiden.", "rfb-reflexion"],
     ["zwei Ziele von Reflexion nennen und erklären, warum sie eine Kernkompetenz ist.", "rfb-reflexion"],
