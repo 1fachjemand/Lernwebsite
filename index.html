@@ -514,6 +514,124 @@ footer{padding:30px 0 70px}
   .figsvg .tT,.figsvg .tA,.figsvg .tW,.figsvg .k1,.figsvg .k2,.figsvg .k3{font-size:19px}
   .figsvg .tM{font-size:15px}
 }
+
+/* ---------- Neuer Aufbau (ruhiger) ---------- */
+:root{--bg:#F6F7F9;--nav:#F6F7F9;--ink:#16181D;--muted:#5B6270;--line:#E3E6EB;--accent:#0F766E;--accent-t:#E6F2F0;--accent-ink:#FFFFFF;--seg:#E9ECF1}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--accent:#5EC4B6;--accent-t:#163632;--accent-ink:#0F1626;--seg:#111A2C}}
+:root[data-theme="dark"]{--accent:#5EC4B6;--accent-t:#163632;--accent-ink:#0F1626;--seg:#111A2C}
+
+.ld header.hero{padding:22px 0 8px}
+.ld header.hero h1{font-size:clamp(1.9rem,5vw,2.6rem);font-weight:700;max-width:none;letter-spacing:-.015em}
+.ld header.hero p.sub,.ld header.hero .chips{display:none}
+.ld main.wrap{padding-bottom:20px}
+.ld .crumbs{margin-top:6px}
+
+.ld-tabs{display:inline-flex;gap:4px;padding:4px;background:var(--seg);border-radius:12px;margin-top:18px;max-width:100%}
+.ld-tabs button{font:inherit;font-size:.98rem;min-height:42px;padding:0 22px;border:0;border-radius:9px;background:transparent;color:var(--muted);cursor:pointer}
+.ld-tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(16,24,40,.1)}
+.ld-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:520px){.ld-tabs{display:flex}.ld-tabs button{flex:1;padding:0 10px}}
+
+.ld-panel{--a:var(--accent);--t:var(--accent-t);padding-top:22px;display:flex;flex-direction:column;gap:18px}
+.ld-panel[hidden]{display:none}
+
+/* Lernziele */
+.ld-goals{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 20px}
+.ld-goals summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 12px;padding:16px 0}
+.ld-goals summary::-webkit-details-marker{display:none}
+.ld-goals summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:8px}
+.ld-gt{font-weight:600;display:flex;align-items:center;gap:8px}
+.ld-gt::before{content:"";width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s;margin-right:2px}
+.ld-goals[open] .ld-gt::before{transform:rotate(45deg)}
+.ld-gc{font-size:.9rem;color:var(--muted)}
+.ld-bar{display:block;height:6px;border-radius:99px;background:var(--seg);overflow:hidden;grid-column:1/-1}
+.ld-bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .3s}
+.ld-gi{font-size:.9rem;color:var(--muted);margin:0 0 4px;display:flex;gap:10px;align-items:center}
+.ld-own{font-size:.78rem;padding:2px 8px;border-radius:99px;background:var(--seg);color:var(--muted)}
+.ld-gl{list-style:none;margin:0;padding:0 0 10px}
+.ld-gl li{display:flex;align-items:flex-start;gap:10px;border-top:1px solid var(--line);padding:4px 0}
+.ld-gl li:first-child{border-top:0}
+.ld-gl label{flex:1;display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:9px 0;cursor:pointer;line-height:1.45}
+.ld-gl input{flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:var(--accent)}
+.ld-gl li.ok label span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+.ld-gk{flex:0 0 auto;font:inherit;font-size:.85rem;min-height:36px;margin-top:5px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--accent);cursor:pointer;white-space:nowrap}
+.ld-gk:hover{background:var(--accent-t)}
+
+/* Kapitelleiste */
+.ld-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.ld-chips::-webkit-scrollbar{display:none}
+@media (min-width:900px){.ld-chips{flex-wrap:wrap;overflow:visible}}
+.ld-chip{flex:0 0 auto;display:flex;align-items:center;gap:8px;font:inherit;font-size:.95rem;min-height:42px;padding:0 16px 0 8px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.ld-cn{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--seg);font-size:.82rem;font-weight:600;color:var(--muted)}
+.ld-chip.ok .ld-cn{background:var(--accent-t);color:var(--accent);font-size:0}
+.ld-chip.ok .ld-cn::after{content:"✓";font-size:.9rem}
+.ld-chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.ld-chip.on .ld-cn{background:rgba(255,255,255,.22);color:var(--accent-ink)}
+.ld-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Kapitel */
+.ld section.topic.ld-chap{padding:26px 28px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+@media (max-width:620px){.ld section.topic.ld-chap{padding:20px 16px}}
+.ld .ld-chap .topic-head{display:block;border:0;padding:0;margin:0 0 18px}
+.ld-kn{display:block;font-size:.9rem;color:var(--muted);margin-bottom:4px;font-family:"Inter",system-ui,sans-serif}
+.ld .ld-chap .topic-head h2{font-size:clamp(1.5rem,4vw,2rem);font-weight:700}
+.ld-key{background:var(--accent-t);border-radius:14px;padding:16px 20px;margin-bottom:20px}
+.ld-kt{font-weight:600;color:var(--accent);font-size:.95rem;margin-bottom:6px}
+.ld-key ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:1.04rem}
+.ld-key b{color:inherit}
+details.ld-more{border-top:1px solid var(--line)}
+details.ld-more:last-of-type{border-bottom:1px solid var(--line)}
+details.ld-more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 0}
+details.ld-more>summary::-webkit-details-marker{display:none}
+details.ld-more>summary::after{content:"";margin-left:auto;flex:0 0 auto;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+details.ld-more[open]>summary::after{transform:rotate(-135deg)}
+details.ld-more>summary h3{margin:0;font-size:1.12rem;font-weight:600}
+details.ld-more>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.ld-mb{padding:2px 0 22px}
+.ld-mb>:first-child{margin-top:0}
+
+.ld-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ld-foot button{font:inherit;min-height:48px;padding:0 20px;border-radius:99px;cursor:pointer}
+.ld-prev{border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.ld-next{border:0;background:var(--accent);color:var(--accent-ink);font-weight:600;margin-left:auto;max-width:100%}
+.ld-foot button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:520px){.ld-next{width:100%}}
+
+/* Üben */
+.ld-urow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ld-urow label{font-size:.92rem;color:var(--muted)}
+.ld-urow select{font:inherit;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
+.ld-tasks{display:flex;flex-direction:column;gap:16px}
+.ld-tasks .task{margin:0;border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+@media (max-width:620px){.ld-tasks .task{padding:18px 16px}}
+.ld-tasks .task[hidden]{display:none}
+.ld-tasks .task h3{color:var(--ink);font-size:1.15rem}
+.ld-tasks .task button{min-height:44px}
+.ld .ld-panel section.topic.test{padding:10px 0 0}
+.ld .ld-panel section.topic.test .topic-head{border-bottom:0;margin-bottom:12px;padding-bottom:0}
+.ld .ld-panel section.topic.test .topic-head .code{display:none}
+.ld .ld-panel section.topic.test .topic-head h2{font-size:1.4rem}
+.ld .ld-panel .exam-start{margin-top:0}
+
+/* Fortschritt auf Themenkarten */
+.ld-pg{display:flex;align-items:center;gap:8px;margin-top:10px}
+.ld-pg .ld-bar{flex:1}
+.ld-pn{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+a.tcard2.ld-done .ld-pn::after{content:" ✓";color:var(--accent)}
+.ld .ovgrid{display:none}
+.task .note{all:revert;display:block;margin-top:10px;font-size:.9rem;color:var(--muted)}
+.task .note:empty{display:none}
+@media (max-width:899px){.side-nav{display:none}.side-nav.open{display:flex}}
+.ld-foot button{line-height:1.3;padding-top:10px;padding-bottom:10px}
+.side-toggle{display:none}
+@media (min-width:900px){
+  .side-toggle{display:grid;place-items:center;position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:0 2px 10px rgba(16,24,40,.1)}
+  .side-toggle:hover{border-color:var(--accent)}
+  .side-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .side-toggle[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  html.side-off .side{display:none}
+  html.side-off .app{padding-left:84px}
+}
 </style>
 </head>
 <body>
@@ -3390,14 +3508,7 @@ footer{padding:30px 0 70px}
   <div class="wrap">
     <h1>Repetitionsprüfung 1. Lehrjahr</h1>
     <p class="sub">BKU 4. Repetition der Handlungskompetenzen aus BKU 2 im 1. Lehrjahr. Sechs Themen, jedes mit Aufgaben am Ende.</p>
-    <div class="chips">
-      <span class="chip b">Bedürfnisse</span>
-      <span class="chip g">Übergänge</span>
-      <span class="chip p">Pflege</span>
-      <span class="chip" style="background:#ECE7FA;color:#6A4FB3">Erikson</span>
-      <span class="chip b">Identität</span>
-      <span class="chip p">Privatsphäre und Schlaf</span>
-    </div>
+    
   </div>
 </header>
   <div class="wrap"><div class="secnav" aria-label="Abschnitte"><button type="button" data-target="b4-beduerfnisse">Bedürfnisse</button><button type="button" data-target="b4-uebergaenge">Übergänge</button><button type="button" data-target="b4-pflege">Pflege</button><button type="button" data-target="b4-erikson">Erikson</button><button type="button" data-target="b4-identitaet">Identität</button><button type="button" data-target="b4-privat">Privatsphäre</button><button type="button" data-target="b4-selbsttest">Selbsttest</button></div></div>
@@ -4070,6 +4181,7 @@ footer{padding:30px 0 70px}
       document.title = "Lernwebsite";
     }
     window.scrollTo(0, 0);
+    if (window.ldRefresh) window.ldRefresh();
   }
   window.currentTopic = function(){ return current; };
   window.topicTitle = function(t){ return TOP[t] ? TOP[t].title : ""; };
@@ -4209,6 +4321,7 @@ footer{padding:30px 0 70px}
     var target = "#" + e.topic;
     var jump = function(){
       if (!e.el) return;
+      if (window.ldReveal) window.ldReveal(e.el);
       if (e.det) e.el.open = true;
       e.el.scrollIntoView({behavior:"smooth", block:"center"});
       e.el.classList.add("flash");
@@ -5082,7 +5195,7 @@ footer{padding:30px 0 70px}
       {k:"K3", q:"Said spielt gerne mit Autos. Auf welcher Stufe der Bedürfnispyramide steht «Spielen»?",
        ref:"Auf Stufe 1 (biologische Grundbedürfnisse). In der Musterlösung der Lehrperson gilt Spielen als kindliches Grundbedürfnis."},
       {k:"K3", q:"Said zeigt seiner Mutter stolz, dass er die Schuhe selber binden kann. Welches Bedürfnis steckt dahinter?",
-       ref:"Das Bedürfnis nach Autonomie und Selbständigkeit."},
+       ref:"Beides ist richtig: das Bedürfnis nach Anerkennung und Wertschätzung (Stufe 4 der Pyramide), weil er es stolz zeigt, oder das Bedürfnis nach Autonomie und Selbständigkeit (so steht es in der Musterlösung der Lehrperson, passend zu Erikson: Autonomie vs. Scham und Zweifel). In der Prüfung am besten beides nennen."},
       {k:"K2", q:"Nenne drei Merkmale eines Rituals.",
        ref:"Zum Beispiel: bewusst vollzogene Handlung, feste Regeln und klare Struktur, bestimmter Ort und Zeit, spricht Gefühle an, klarer Anfang und klares Ende. Drei reichen."}
     ],
@@ -5217,6 +5330,595 @@ var LABELS_UNUSED = null;
       if (el) el.scrollIntoView({behavior:"smooth", block:"start"});
     });
   });
+})();
+</script>
+<script>
+/* ---------- Neuer Aufbau: Daten ---------- */
+window.LD_KEY = {
+  "rfb-reflexion": ["<b>Reflexion</b> = bewusst über mein Handeln, Denken und Fühlen nachdenken, um daraus zu lernen.", "<b>Selbst-</b> und <b>Fremdeinschätzung</b> zusammen ergeben ein vollständiges Bild.", "Methoden: <b>Gibbs-Kreis</b> (6 Phasen), <b>Johari-Fenster</b> (4 Bereiche), <b>Feedbackregeln</b>."],
+  "rfb-familie": ["<b>5 Säulen der Identität</b> (Petzold): Leiblichkeit, soziales Netzwerk, Arbeit und Leistung, materielle Sicherheit, Werte und Normen.", "<b>Geschlechterrolle</b> = Erwartungen an ein Geschlecht, erlernt und veränderbar.", "<b>6 Familienformen</b> und <b>6 Familienphasen</b>."],
+  "rfb-beziehungen": ["<b>Beziehung</b> = wechselseitige Verbindung, man nimmt sich wahr und beeinflusst sich.", "Sichere Beziehungen sind die <b>Grundlage</b>, damit Kinder sich wohlfühlen und lernen.", "<b>Privat</b> vs. <b>professionell</b>: gewählt, freiwillig, Dauer, Nähe/Distanz, Hierarchie, Abhängigkeit."],
+
+  "st-grundlagen": ["<b>Steuern</b> finanzieren Aufgaben des Staates. Erhoben von <b>Bund, Kantonen, Gemeinden</b>.", "Grösste Einnahmen des Bundes: <b>MWST</b> und <b>direkte Bundessteuer</b>.", "<b>Direkt</b> = nach Einkommen/Vermögen. <b>Indirekt</b> = beim Kaufen (MWST)."],
+  "st-saetze": ["<b>Progression</b>: Wer mehr verdient, zahlt prozentual mehr.", "<b>MWST</b>: 8,1 % normal · 2,6 % Lebensmittel · 3,8 % Hotel.", "<b>Verrechnungssteuer</b>: 35 %, zurück bei korrekter Steuererklärung."],
+  "st-erklaerung": ["<b>Steuererklärung</b>: Einkommen und Vermögen ans Steueramt melden.", "Wichtig: <b>Lohnausweis</b>, Bankauszüge, Belege. Abzüge z. B. Berufskosten, Säule 3a.", "<b>Finanzausgleich</b>: Starke Kantone unterstützen schwächere."],
+
+  "dg-typen": ["<b>Säulen</b>: Grössen über Zeit. <b>Balken</b>: viele Kategorien, Ranglisten.", "<b>Kreis</b>: Anteile von 100 %. <b>Linie/Fläche</b>: Verlauf über Zeit.", "<b>Organigramm</b>: Struktur einer Organisation."],
+  "dg-wahl": ["Zuerst fragen: <b>Was will ich zeigen?</b>", "Mehrfachantworten ergeben über 100 %: dann <b>kein Kreis</b>, sondern Säulen oder Balken."],
+  "dg-lesen": ["Zuerst den <b>Rahmen</b> prüfen: Titel, Typ, Quelle, Jahr, Befragte, Achsen, Legende.", "<b>Absolut</b> = Anzahl. <b>Relativ</b> = Prozent.", "Fallen: Achse nicht bei 0, kleine Gruppe, Mehrfachantworten."],
+  "dg-text": ["Drei Teile: <b>Beschreibung → Analyse → Interpretation</b>.", "Beschreibung und Analyse sind <b>Fakten</b>, Interpretation ist eine <b>Vermutung</b>.", "Präsens, Zahlen mit Einheit, das Wichtigste zuerst."],
+
+  "ba-beduerfnisse": ["<b>Primär</b> = lebensnotwendig (Essen, Schlaf). <b>Sekundär</b> = Wohlbefinden (Sicherheit, Liebe, Lob).", "<b>Maslow</b>: Eine Stufe muss weitgehend erfüllt sein, bevor die nächste wichtig wird.", "Bedürfnisse zeigen sich <b>verbal</b> und <b>nonverbal</b>."],
+  "ba-tagesablauf": ["<b>5 Tagesphasen</b>: Ruhe, aktive Phase, freies Spiel, Gemeinschaft, Wiederholung durch Rituale.", "Wiederkehrende Phasen ersetzen das fehlende <b>Zeitgefühl</b>.", "Kinder brauchen <b>Struktur</b> und gleichzeitig <b>Flexibilität</b>."],
+  "ba-rituale": ["Rituale geben <b>Geborgenheit, Sicherheit und Struktur</b>.", "Merkmale: bewusst, feste Regeln, Ort und Zeit, Gefühle, klarer Anfang und Ende.", "Arten: Begrüssung, Morgenkreis, Essen, Einschlafen, Übergänge."],
+
+  "ue-begriffe": ["<b>Transition</b> = grosser Übergang: kann krisenhaft sein, zeitlich begrenzt, erst-/einmalig.", "<b>Mikrotransition</b> = kleiner Übergang im Alltag, ca. <b>50 %</b> des Tages.", "Schlecht geplant → Warten und Unruhe."],
+  "ue-modell": ["Ein Übergang fordert das Kind auf <b>3 Ebenen</b>:", "<b>Individuum</b> (Gefühle), <b>Beziehungen</b> (neue, veränderte), <b>Lebenswelten</b> (andere Regeln)."],
+  "ue-phasen": ["<b>Trennung</b> (Ende ankündigen) → <b>Schwelle</b> (Weg begleiten) → <b>Wiedereingliederung</b> (empfangen).", "Mittel: Rituale, Hilfsmittel, akustische und visuelle Signale.", "Material vorbereiten, keine Wartezeiten."],
+
+  "pb-bindung": ["<b>Bindung</b> = tiefe emotionale Verbindung zu Bezugspersonen (Bowlby, Ainsworth).", "<b>Bindungsverhalten</b> (Nähe suchen) und <b>Exploration</b> (erkunden) wechseln sich ab.", "Die Bezugsperson ist der <b>sichere Hafen</b>."],
+  "pb-phasen": ["<b>4 Phasen</b> nach Bowlby: unspezifisch → unterschiedlich → zielkorrigiertes Bindungsverhalten → zielkorrigierte Partnerschaft.", "Phase 3 (ca. 7./8.–36. Monat) = <b>Fremdeln</b>. Eingewöhnung behutsam planen."],
+  "pb-feinfuehligkeit": ["<b>Feinfühligkeit</b> (Ainsworth): Signale <b>wahrnehmen</b>, richtig <b>interpretieren</b>, <b>prompt und angemessen</b> reagieren.", "Auch in schwierigen Momenten: Gefühl benennen, diskret und ruhig handeln."],
+
+  "pf-pikler": ["Pikler: <b>4 Grundprinzipien</b>: liebevoller Respekt, ungeteilte Aufmerksamkeit, behutsame Berührung, sprachliche Begleitung.", "Pflege ist eine <b>1:1-Situation</b>, ca. 1800 Begegnungen im Jahr.", "Drei Aspekte: <b>Hände, Sprechen, Zeit</b>."],
+  "pf-sauberkeit": ["Sauberwerden ist ein <b>Reifungsprozess</b> (ca. 2–4 Jahre).", "Meist zuerst <b>Stuhl</b>, dann <b>Urin</b> kontrolliert. Erst tags, dann nachts trocken.", "Es geht um <b>Autonomie</b>: eigenes Tempo, nicht zwingen."],
+  "pf-intimsphaere": ["<b>Intimsphäre</b> schützen: Schamwände, ruhiger Wickelplatz, diskret sprechen.", "<b>Grenzverletzungen</b>: psychisch, physisch, sexuell.", "<b>7-Punkte-Prävention</b>, Meldepflicht an die KESB."],
+  "pf-hygiene": ["<b>Reinigung</b> → <b>Desinfektion</b> → <b>Sterilisation</b>: immer weniger Keime.", "Immer <b>zuerst reinigen, dann desinfizieren</b>.", "Hände und Haut: Alkohol."],
+
+  "es-bedeutung": ["Beim Essen lernen Kinder <b>Normen und Werte</b> (soziokulturelle Entwicklung).", "Der Esstisch soll ein Ort der <b>Freude</b> sein.", "Essen ist <b>keine Belohnung und keine Strafe</b>. Sättigung akzeptieren."],
+  "es-gestaltung": ["Kleine Gruppen, <b>sofort essen</b>, niemand muss warten.", "Kinder <b>schöpfen selbst</b>, kein Probierzwang.", "Modelle: jederzeit, feste Zeiten, <b>offenes Mittagessen</b>."],
+
+  "ew-schwangerschaft": ["Schwangerschaft: <b>40 Wochen</b>, drei Trimenone. Embryo → Fetus → Säugling.", "<b>4 Geburtsphasen</b>: Eröffnung, Übergang, Austreibung, Nachgeburt."],
+  "ew-bbe": ["<b>Betreuung</b> = Grundbedürfnisse. <b>Erziehung</b> = Umgebung und Regeln. <b>Bildung</b> = das Kind bildet sich selbst.", "Erziehung und Betreuung sind die <b>Voraussetzung</b> für Bildung.", "<b>Ko-Konstruktion</b> vs. <b>Selbstbildung</b>."],
+  "ew-sozial": ["<b>Sichere Bindung</b> ist der Grundstein der sozial-emotionalen Entwicklung.", "<b>Selbstkonzept</b> = Bild, das ich von mir habe.", "3 Quellen: <b>Verhalten anderer, Gespräche, eigene Einschätzung</b>."],
+
+  "id-entwicklung": ["Entwicklung ist <b>aufbauend, altersbezogen, nachhaltig, kontinuierlich</b>.", "<b>7 Regeln</b> der Entwicklung, z. B. feste Reihenfolge.", "<b>Sensible Phasen</b>: Zeitfenster, in denen ein Kind leicht lernt."],
+  "id-identitaet": ["<b>Identität</b> = «Das bin ich!»", "<b>Personale</b> (einmalig) und <b>soziale</b> Identität (Teil der Gruppe).", "<b>5 Säulen</b> nach Petzold."],
+  "id-erikson": ["Erikson: <b>8 Stufen</b>, jede mit einer <b>Krise</b> zwischen zwei Polen.", "Ziel ist eine <b>Balance</b>, die Stufen bauen aufeinander auf.", "Kita: Urvertrauen, Autonomie, Initiative."],
+
+  "bo-grundlagen": ["<b>Wahrnehmung</b> = ohne Ziel. <b>Beobachtung</b> = zielgerichtet.", "<b>Alltagsbeobachtung</b> zufällig, <b>fachliche Beobachtung</b> geplant.", "Nur notieren, was man sieht: <b>objektiv</b> statt interpretiert."],
+  "bo-planung": ["4 Vorüberlegungen: <b>Ziel, Methode, Organisation, Thema</b>.", "<b>Ziele nach Leu</b>: das Kind verstehen, Fortschritte kontrollieren, Probleme früh erkennen.", "Methoden: offen/verdeckt, teilnehmend/nicht, strukturiert/unstrukturiert."],
+  "bo-fehler": ["<b>6 Fehler</b>: Einstellung, Halo-Effekt, Milde, Kontrast, Vorrang, letzter Eindruck.", "Vermeiden: geplant, mehrmals beobachten, im Team vergleichen."],
+
+  "bw-apparat": ["<b>Aktiv</b>: Muskeln, Sehnen. <b>Passiv</b>: Knochen, Gelenke, Knorpel, Bänder.", "Muskeln verkürzen sich, Sehnen übertragen die Kraft auf die Knochen."],
+  "bw-motorik": ["Von <b>oben nach unten</b>, von <b>innen nach aussen</b>.", "Erst <b>Grob-</b>, dann <b>Feinmotorik</b>.", "Motorik ist <b>Reifung</b>: nichts antrainieren."],
+  "bw-angebote": ["<b>Bewegungsqualitäten</b>: z. B. Kraft, Ausdauer, Gleichgewicht, Koordination.", "3 Arten: <b>im Alltag, geführt, frei</b>.", "Planen mit der <b>6-Schritte-Treppe</b>."],
+  "bw-ruhe": ["Aktive Phasen und <b>Ruhephasen</b> wechseln sich ab.", "Entspannung: <b>passend, kurz, freiwillig</b>."],
+
+  "rg-privat": ["<b>Privatsphäre</b> = nicht öffentlicher Bereich, in dem man sich frei entfaltet.", "<b>3 Dimensionen</b>: Privatsphäre, Privatangelegenheit, Privatheit.", "<b>Sozial</b> (Intimsphäre) und <b>räumlich</b> (Rückzug)."],
+  "rg-rueckzug": ["Rückzugsorte: Raumtrenner, Kuschelecke, Hochebene, Eigentumsfächer.", "Trotzdem gilt die <b>Aufsichtspflicht</b>: diskret aus Distanz."],
+  "rg-schlaf": ["Schlaf: verarbeiten, wachsen, Immunsystem, Konzentration.", "<b>Müdigkeitssignale</b> erkennen: gähnen, Augen reiben, quengeln.", "Schlaffördernd: Rituale, vertraute Person, Kuscheltier."],
+
+  "bi-werte": ["<b>Werte</b> = was wünschenswert ist. <b>Normen</b> = konkrete Regeln daraus.", "Der Wert ist das <b>Warum</b>, die Norm das <b>Wie</b>.", "Werte FaBe: Empathie, Verantwortung, Respekt, Ehrlichkeit."],
+  "bi-rollen": ["<b>Soziale Rolle</b> = Summe der Erwartungen an eine Position.", "<b>Intra</b> = Konflikt in einer Rolle. <b>Inter</b> = zwischen zwei Rollen.", "Dazu: Rollen-Selbstbild-Konflikt."],
+  "bi-funktionen": ["Funktionen: Kita-Leitung, Gruppenleitung, FaBe, Lernende, Praktikantin.", "<b>Pflichten</b>: Arbeit selbst leisten, Sorgfalt und Treue.", "<b>Rechte</b>: Schutz, Lohn, Ferien (bis 20 Jahre: 5 Wochen), Arbeitszeugnis."],
+
+  "sr-kompetenz": ["<b>Handlungskompetenz</b> = 4 Teile:", "<b>Fach-, Methoden-, Sozial-</b> und <b>Selbstkompetenz</b>."],
+  "sr-stress": ["<b>Stress</b> = Reaktion, wenn Bewältigungsmöglichkeiten fehlen.", "<b>Eustress</b> spornt an, <b>Distress</b> macht krank.", "Coping: <b>problemorientiert</b> oder <b>emotionsorientiert</b>."],
+  "sr-burnout": ["<b>Burnout</b> = Endpunkt eines langen Prozesses von Erschöpfung.", "Belastungen in der Kita: Lärm, Zeitdruck, Rücken, Infekte.", "<b>Prävention</b>: Entspannung, Zeitmanagement, Probleme früh ansprechen, Ausgleich."],
+
+  "ds-grundlagen": ["Datenschutz schützt <b>Personen</b>, nicht Daten.", "<b>Personendaten</b> = alle Angaben zu einer Person. Dritte = alle, die nicht direkt betreuen.", "Gesetze: <b>Art. 13 BV</b>, <b>Schweigepflicht DSG</b> (Art. 35, neu Art. 62)."],
+  "ds-grundsaetze": ["<b>6 Grundsätze</b>: rechtmässig, verhältnismässig, transparent, richtig, sicher, zeitlich begrenzt.", "Betroffene haben ein <b>Einsichtsrecht</b>.", "Weitergeben nur mit <b>Gesetz, überwiegendem Interesse</b> oder <b>Einwilligung</b>."],
+  "ds-praxis": ["Fotos nur mit <b>Einwilligung</b> und auf Geräten des Betriebs.", "Keine Auskunft an Dritte, Polizei an die <b>Leitung</b> verweisen.", "Einem Kind <b>kein Geheimnis</b> versprechen."],
+
+  "bn-beziehung": ["<b>Beziehung</b> = längerfristiger, verbindlicher Kontakt mit gegenseitiger Verantwortung.", "<b>Symmetrisch</b> (Augenhöhe) oder <b>asymmetrisch</b> (FaBe–Kind).", "Haltungen nach <b>Rogers</b>: Empathie, Wertschätzung, Echtheit."],
+  "bn-sozialisation": ["<b>Sozialisation</b> = lebenslanges Hineinwachsen in die Gesellschaft.", "Phasen: <b>primär, sekundär, tertiär, quartär</b>.", "Die FaBe ist selbst eine <b>Sozialisationsinstanz</b>."],
+  "bn-familie": ["Familie = <b>erste und wichtigste</b> Sozialisationsinstanz.", "<b>4 Funktionen</b>: Reproduktion, Produktion, Sozialisation, Regeneration.", "Beziehungsnetz: Eltern, Geschwister, Verwandte, Nachbarn, Freunde, Kita."],
+
+  "gr-merkmale": ["<b>6 Merkmale</b>: mind. 3 Personen, Austausch, gemeinsame Ziele, Wir-Gefühl, Stabilität, Struktur.", "Gruppen geben Zugehörigkeit, soziales Lernen, Hilfe."],
+  "gr-formen": ["<b>Primär/sekundär</b>, <b>formell/informell</b>, Eigen- und Fremdgruppe.", "<b>Tuckman</b>: Forming, Storming, Norming, Performing, Adjourning."],
+
+  "ko-grundlagen": ["<b>Verbal</b> (was), <b>paraverbal</b> (wie), <b>nonverbal</b> (Körper).", "Sender codiert, Empfänger decodiert. <b>Einweg</b> vs. <b>Zweiweg</b>.", "Watzlawick: <b>Man kann nicht nicht kommunizieren.</b>"],
+  "ko-quadrat": ["Jede Nachricht hat <b>4 Seiten</b>: Sache, Selbstkundgabe, Beziehung, Appell.", "Missverständnis = mit einem anderen <b>Ohr</b> gehört als gemeint."],
+  "ko-gespraech": ["<b>Ich-Botschaft</b>: Wahrnehmung, Gefühl, Bedürfnis, Bitte.", "<b>Aktiv zuhören</b>: paraphrasieren, verbalisieren, nachfragen.", "Fragearten: offen, geschlossen, Warum-, Suggestiv-, Mehrfachfrage."],
+
+  "pl-planung": ["<b>Planung</b> = Handlungsschritte gedanklich vorwegnehmen.", "<b>IPERKA</b>: informieren, planen, entscheiden, realisieren, kontrollieren, auswerten.", "Erst Anlass, dann <b>Ziel</b>, dann Methode."],
+  "pl-ziele": ["<b>SMART</b>: spezifisch, messbar, attraktiv, realistisch, terminiert.", "<b>W-Fragen</b>: wer, was, wann, wo, womit.", "Ziele immer <b>positiv</b> formulieren."],
+  "pl-treppe": ["<b>6 Schritte</b>: Standort, Ziele, planen, durchführen, auswerten, reflektieren.", "<b>Auswertung</b> = Ziel erreicht? <b>Reflexion</b> = Wie habe ich gehandelt?"],
+
+  "tm-team": ["Jedes Team ist eine Gruppe, aber nicht umgekehrt.", "<b>4 Aspekte</b>: gemeinsames Ziel, Aufgaben, Rollen, Wir-Gefühl.", "Hilft: offene Kommunikation, klare Absprachen."],
+  "tm-belbin": ["<b>Belbin</b>: 9 Teamrollen in 3 Bereichen.", "<b>Handlungs-, wissens-</b> und <b>kommunikationsorientiert</b>.", "Ein gutes Team braucht eine <b>Mischung</b>."],
+  "tm-begleitung": ["<b>Supervision</b>: extern geleitet.", "<b>Intervision</b>: kollegial, Leitung wechselt.", "<b>Coaching</b>: lösungsorientiert, Hilfe zur Selbsthilfe."],
+
+  "sz-vorbereiten": ["Gefässe: Teamsitzung, Standort-, Eltern-, Ausbildungsgespräch.", "Vorbereiten: Ziel, Teilnehmende, Raum, <b>Einladung mit Traktandenliste</b>.", "Rollen: <b>Sitzungsleitung</b> und <b>Protokollführung</b>."],
+  "sz-durchfuehren": ["Ablauf: <b>Einstieg → Durchführung → Abschluss</b>.", "Auswerten: Reflexion, Feedback, Ziele überprüfen.", "Protokoll: Datum, Anwesende, Traktanden, Beschlüsse, <b>Pendenzen</b>."],
+
+  "b4-beduerfnisse": ["<b>Maslow</b>: 8 Stufen. Stufe 1 primär, 2 bis 8 sekundär.", "Bedürfnisse erkennen: <b>verbal</b> und <b>nonverbal</b>.", "<b>Rituale</b> geben Geborgenheit, Sicherheit und Orientierung."],
+  "b4-uebergaenge": ["Drei Phasen: <b>davor, während, danach</b>.", "<b>Drei Ebenen</b>: Individuum, persönliche Beziehungen, Lebenswelten.", "Braucht <b>Personal und Zeit</b>."],
+  "b4-pflege": ["Pikler: Respekt, Aufmerksamkeit, Berührung, Sprache.", "Unter 3 Jahren: Pflege ist <b>Beziehungszeit</b>, nicht nur pflegen.", "Beim Wickeln: <b>ankündigen</b>, mitmachen lassen, gleiche Person."],
+  "b4-erikson": ["Erikson: <b>8 Phasen</b>, für die Kita zählen die ersten fünf.", "Jede Phase hat eine <b>Krise</b> und ein Kriterienpaar.", "<b>Feinfühligkeit</b> (Ainsworth): wahrnehmen, interpretieren, prompt und angemessen reagieren."],
+  "b4-identitaet": ["<b>Personale</b> und <b>soziale</b> Identität.", "Petzold = <b>5 Säulen der Identität</b>. Tschöpe-Scheffler = <b>5 Säulen der Erziehung</b>.", "Ermutigen statt nur loben."],
+  "b4-privat": ["<b>Soziale</b> (Intimsphäre) und <b>räumliche</b> Privatsphäre (Rückzug).", "3 Dimensionen: Privatsphäre, Privatangelegenheit, Privatheit.", "Rückzug ermöglichen, <b>Aufsichtspflicht</b> bleibt."]
+};
+
+window.LD_GOALS = {
+  "reflexion-familie-beziehungen": {items: [
+    ["den Begriff Reflexion definieren und Selbst- und Fremdeinschätzung unterscheiden.", "rfb-reflexion"],
+    ["zwei Ziele von Reflexion nennen und erklären, warum sie eine Kernkompetenz ist.", "rfb-reflexion"],
+    ["Methoden der Reflexion erläutern (Johari-Fenster, Gibbs-Kreis).", "rfb-reflexion"],
+    ["die Feedbackregeln mit Beispielen aus dem Alltag erläutern.", "rfb-reflexion"],
+    ["meine Haltung mit den vier Bereichen des Johari-Fensters einordnen.", "rfb-reflexion"],
+    ["meine Identität mit den 5 Säulen nach Petzold analysieren.", "rfb-familie"],
+    ["die Geschlechterrolle an Beispielen aus meiner Biografie reflektieren.", "rfb-familie"],
+    ["die sechs Familienformen erklären.", "rfb-familie"],
+    ["die Familienphasen mit Beispielen beschreiben.", "rfb-familie"],
+    ["den Begriff Beziehung definieren und ihre Bedeutung im Beruf erklären.", "rfb-beziehungen"],
+    ["private und professionelle Beziehungen unterscheiden.", "rfb-beziehungen"]
+  ]},
+  "steuern": {own: true, items: [
+    ["erklären, was Steuern sind und wer sie erhebt.", "st-grundlagen"],
+    ["direkte und indirekte Steuern unterscheiden.", "st-grundlagen"],
+    ["die Steuerprogression erklären.", "st-saetze"],
+    ["die drei MWST-Sätze mit Beispielen nennen.", "st-saetze"],
+    ["die Verrechnungssteuer berechnen und erklären, wie man sie zurückbekommt.", "st-saetze"],
+    ["sagen, was in die Steuererklärung gehört.", "st-erklaerung"],
+    ["den Finanzausgleich erklären.", "st-erklaerung"]
+  ]},
+  "diagramme": {own: true, items: [
+    ["die Diagrammtypen und ihren Zweck nennen.", "dg-typen"],
+    ["zu einer Fragestellung den passenden Typ wählen.", "dg-wahl"],
+    ["ein Diagramm lesen und Fallen erkennen.", "dg-lesen"],
+    ["absolute und relative Werte unterscheiden.", "dg-lesen"],
+    ["einen Auswertungstext in drei Teilen schreiben.", "dg-text"]
+  ]},
+  "betreuungsalltag": {items: [
+    ["mit der Bedürfnispyramide (Maslow) kindliche Bedürfnisse erfassen.", "ba-beduerfnisse"],
+    ["einen bedürfnisgerechten Tagesablauf beschreiben.", "ba-tagesablauf"],
+    ["Bedeutung und Merkmale von Ritualen erläutern.", "ba-rituale"],
+    ["für verschiedene Tagesphasen Rituale gestalten.", "ba-rituale"],
+    ["Möglichkeiten zur Rhythmisierung des Tages erläutern.", "ba-tagesablauf"],
+    ["die Wirkung von Struktur und Rhythmus erläutern.", "ba-tagesablauf"]
+  ]},
+  "uebergaenge": {items: [
+    ["die drei Phasen eines Übergangs an einer Mikrotransition erklären.", "ue-phasen"],
+    ["mit dem Transitionsmodell die Anforderungen an Kinder erkennen und begründen.", "ue-modell"],
+    ["Hilfsmittel (z. B. Verse, Lieder) für gelingende Übergänge einsetzen.", "ue-phasen"]
+  ]},
+  "beziehungen-gestalten": {items: [
+    ["Wichtigkeit und Merkmale einer sicheren Bindung beschreiben.", "pb-bindung"],
+    ["die Beziehung mit den drei Aspekten der Feinfühligkeit (Ainsworth) erläutern.", "pb-feinfuehligkeit"],
+    ["Bedürfnisse von Säuglingen erkennen und passende Reaktionen erläutern.", "pb-feinfuehligkeit"],
+    ["die vier Phasen der Bindungsentwicklung (Bowlby) beschreiben.", "pb-phasen"]
+  ]},
+  "pflege": {items: [
+    ["die 4 Grundprinzipien der Pflege nach Pikler beschreiben.", "pf-pikler"],
+    ["die Aspekte der beziehungsorientierten Pflege beschreiben.", "pf-pikler"],
+    ["die Bedeutung der Autonomie beim Sauberwerden erläutern.", "pf-sauberkeit"],
+    ["den Verlauf der Kontrolle von Stuhl und Urin beschreiben.", "pf-sauberkeit"],
+    ["beschreiben, wie ich Kinder beim Sauberwerden feinfühlig unterstütze.", "pf-sauberkeit"],
+    ["erklären, wie ich die Intimsphäre bei der Körperpflege schütze.", "pf-intimsphaere"],
+    ["die Grundlagen des Wickelns beschreiben.", "pf-pikler"],
+    ["Reinigung, Desinfektion und Sterilisation beschreiben.", "pf-hygiene"],
+    ["die Händehygiene im Alltag beschreiben und begründen.", "pf-hygiene"]
+  ]},
+  "essen": {items: [
+    ["die Bedeutung des gemeinsamen Essens für Normen und Werte erklären.", "es-bedeutung"],
+    ["erklären, wie Esssituationen räumlich und zeitlich gestaltet werden.", "es-gestaltung"],
+    ["Rituale und Regeln beim Essen beschreiben.", "es-gestaltung"],
+    ["zeigen, wie Kinder zu gesundem, selbstbestimmtem Essen begleitet werden.", "es-bedeutung"]
+  ]},
+  "entwicklung": {items: [
+    ["die Phasen der Schwangerschaft beschreiben.", "ew-schwangerschaft"],
+    ["die vier Phasen der Geburt beschreiben.", "ew-schwangerschaft"],
+    ["Erziehung, Betreuung und Bildung und ihren Zusammenhang erläutern.", "ew-bbe"],
+    ["die Bedeutung der sozial-emotionalen Entwicklung beschreiben.", "ew-sozial"],
+    ["den Begriff Selbstkonzept beschreiben.", "ew-sozial"],
+    ["die drei Informationsquellen des Selbstkonzepts nennen.", "ew-sozial"]
+  ]},
+  "identitaet": {items: [
+    ["Definition und Grundlagen der Entwicklung beschreiben.", "id-entwicklung"],
+    ["erklären, was sensible Phasen sind.", "id-entwicklung"],
+    ["personale und soziale Identität und ihre Wichtigkeit benennen.", "id-identitaet"],
+    ["altersspezifische Förderung der Identität beschreiben.", "id-identitaet"],
+    ["meine eigene Identität mit den 5 Säulen (Petzold) darstellen.", "id-identitaet"],
+    ["die psychosozialen Phasen nach Erikson beschreiben.", "id-erikson"],
+    ["mit Erikson die Herausforderungen jeder Phase erkennen.", "id-erikson"]
+  ]},
+  "beobachten": {items: [
+    ["Interpretation und Beobachtung unterscheiden.", "bo-grundlagen"],
+    ["Alltagsbeobachtung und fachliche Beobachtung unterscheiden.", "bo-grundlagen"],
+    ["die Grundlagen der fachlichen Beobachtung erläutern.", "bo-planung"],
+    ["die vier Phasen des Beobachtungsprozesses anwenden.", "bo-planung"],
+    ["Wahrnehmungs- und Beobachtungsfehler beschreiben und zuordnen.", "bo-fehler"],
+    ["Hilfsmittel zur Dokumentation nennen.", "bo-planung"]
+  ]},
+  "bewegung": {items: [
+    ["das Zusammenspiel des Bewegungsapparats beschreiben.", "bw-apparat"],
+    ["die motorische Entwicklung in den Altersstufen beschreiben.", "bw-motorik"],
+    ["Bewegungsangebote passend zu Fähigkeiten und Alter planen.", "bw-angebote"],
+    ["die Bewegungsqualitäten nennen und Angebote dazu planen.", "bw-angebote"],
+    ["die Wichtigkeit von Ruhephasen beschreiben.", "bw-ruhe"],
+    ["Methoden für Ruhe und Entspannung nennen.", "bw-ruhe"],
+    ["die Wirkung von Bewegung auf Entwicklung und Wohlbefinden analysieren.", "bw-angebote"]
+  ]},
+  "raumgestaltung": {items: [
+    ["Privatsphäre, Privatangelegenheit und Privatheit unterscheiden.", "rg-privat"],
+    ["das Bedürfnis nach sozialer und räumlicher Privatsphäre erkennen.", "rg-privat"],
+    ["die Dimensionen der Privatsphäre an Beispielen erläutern.", "rg-privat"],
+    ["sensible Situationen untersuchen und Lösungen ableiten.", "rg-rueckzug"],
+    ["Schlafsignale erkennen und schlaffördernde Massnahmen beschreiben.", "rg-schlaf"],
+    ["Rückzugsmöglichkeiten durch Raum und Tagesgestaltung planen.", "rg-rueckzug"]
+  ]},
+  "berufsidentitaet": {items: [
+    ["das Berufsbild und seine Bedeutung für die Gesellschaft verdeutlichen.", "bi-werte"],
+    ["die Begriffe Werte und Normen erklären.", "bi-werte"],
+    ["wichtige Werte und Haltungen der Berufsrolle FaBe erläutern.", "bi-werte"],
+    ["den Begriff soziale Rolle mit Beispielen erklären.", "bi-rollen"],
+    ["Intra-, Inter- und Rollen-Selbstbild-Konflikte unterscheiden.", "bi-rollen"],
+    ["Funktionen und Ansprechpersonen in meinem Arbeitsbereich erläutern.", "bi-funktionen"],
+    ["meine Rechte und Pflichten als Fachperson beschreiben.", "bi-funktionen"]
+  ]},
+  "stress": {items: [
+    ["Handlungskompetenz mit Fach-, Methoden-, Sozial- und Selbstkompetenz erläutern.", "sr-kompetenz"],
+    ["Stress (Eu- und Distress) und Burnout mit Beispielen erklären.", "sr-stress"],
+    ["eigene gesundheitsfördernde und präventive Massnahmen erläutern.", "sr-burnout"]
+  ]},
+  "datenschutz": {items: [
+    ["den Umgang mit Informationen nach Datenschutz und Schweigepflicht erklären.", "ds-grundsaetze"],
+    ["Verstösse (Art. 13 BV, Art. 35 DSG) in Beispielen erkennen.", "ds-praxis"],
+    ["die Konsequenzen von Verstössen aufzeigen.", "ds-grundlagen"]
+  ]},
+  "beziehungsnetz": {items: [
+    ["die Definition von sozialen Beziehungen erklären.", "bn-beziehung"],
+    ["die Bedeutung sozialer Kontakte für betreute Personen aufzeigen.", "bn-familie"],
+    ["das Beziehungsnetz der betreuten Personen einordnen.", "bn-familie"],
+    ["Sozialisation beschreiben und die Phasen unterscheiden.", "bn-sozialisation"],
+    ["die Bedeutung von Familie und Umfeld erläutern.", "bn-familie"]
+  ]},
+  "gruppen": {items: [
+    ["die Merkmale einer Gruppe darlegen.", "gr-merkmale"],
+    ["Bedeutung und Nutzen von Gruppen erläutern.", "gr-merkmale"],
+    ["verschiedene Gruppenformen mit Beispielen erläutern.", "gr-formen"]
+  ]},
+  "kommunikation": {items: [
+    ["adressatengerecht kommunizieren (Alter, Rolle, Kultur, Sprache).", "ko-gespraech"],
+    ["meine Anliegen mit Ich-Botschaften mitteilen.", "ko-gespraech"],
+    ["Kommunikationsregeln an Beispielen anwenden.", "ko-grundlagen"],
+    ["mit Ein- und Zweiwegkommunikation Störungen erklären.", "ko-grundlagen"],
+    ["verbal, nonverbal und paraverbal an Beispielen zeigen.", "ko-grundlagen"],
+    ["Techniken des aktiven Zuhörens anwenden.", "ko-gespraech"],
+    ["Gespräche mit dem Kommunikationsquadrat untersuchen.", "ko-quadrat"],
+    ["verschiedene Fragearten gezielt anwenden.", "ko-gespraech"],
+    ["meine Vorbildfunktion in der Kommunikation umsetzen.", "ko-gespraech"]
+  ]},
+  "planen": {items: [
+    ["den Begriff Planung definieren und Planungsinstrumente nennen.", "pl-planung"],
+    ["Einzel- und Gruppenaktivität erläutern.", "pl-planung"],
+    ["die Vorteile einer Tagesplanung erläutern.", "pl-planung"],
+    ["mit der 6-Schritte-Treppe eine Aktivität planen.", "pl-treppe"],
+    ["mit IPERKA das Vorgehen einer Planung beschreiben.", "pl-planung"],
+    ["die Bedeutung von Zielen erläutern.", "pl-ziele"],
+    ["Ziele nach SMART und den W-Fragen formulieren.", "pl-ziele"],
+    ["Ziele auf SMART und W-Fragen prüfen.", "pl-ziele"]
+  ]},
+  "teamarbeit": {items: [
+    ["die Aspekte der Teamarbeit erläutern (Ziel, Aufgaben, Rollen, Wir-Gefühl).", "tm-team"],
+    ["Faktoren für eine wirksame Zusammenarbeit beschreiben.", "tm-team"],
+    ["die Teamrollen nach Belbin unterscheiden.", "tm-belbin"],
+    ["daraus Schlüsse für mein Handeln im Team ziehen.", "tm-belbin"],
+    ["Supervision, Intervision und Coaching darstellen.", "tm-begleitung"],
+    ["eine Intervision mit einer eigenen Fallbeschreibung durchführen.", "tm-begleitung"]
+  ]},
+  "sitzungen": {items: [
+    ["Sitzungsgefässe nennen und beschreiben.", "sz-vorbereiten"],
+    ["beschreiben, wie eine Sitzung vorbereitet wird.", "sz-vorbereiten"],
+    ["Methoden für Einstieg, Durchführung und Abschluss erklären.", "sz-durchfuehren"],
+    ["die Rollen Sitzungsleitung und Protokollführung beschreiben.", "sz-vorbereiten"],
+    ["erläutern, wie eine Sitzung ausgewertet wird.", "sz-durchfuehren"],
+    ["die Bestandteile eines Protokolls aufzählen.", "sz-durchfuehren"]
+  ]},
+  "bku4-repetition": {own: true, items: [
+    ["Bedürfnisse mit der Pyramide nach Maslow einordnen.", "b4-beduerfnisse"],
+    ["die Merkmale eines Rituals nennen.", "b4-beduerfnisse"],
+    ["die drei Phasen und drei Ebenen eines Übergangs erklären.", "b4-uebergaenge"],
+    ["die 4 Grundprinzipien nach Pikler beim Wickeln umsetzen.", "b4-pflege"],
+    ["die ersten fünf Phasen nach Erikson beschreiben.", "b4-erikson"],
+    ["feinfühlig reagieren (wahrnehmen, interpretieren, reagieren).", "b4-erikson"],
+    ["die 5 Säulen nach Petzold und nach Tschöpe-Scheffler unterscheiden.", "b4-identitaet"],
+    ["soziale und räumliche Privatsphäre unterscheiden.", "b4-privat"]
+  ]}
+};
+
+/* ---------- Neuer Aufbau: Lernen · Üben · Prüfung ---------- */
+(function(){
+  var KEY = window.LD_KEY || {}, GOALS = window.LD_GOALS || {}, SITE = window.SITE || {TOP:{}};
+  function el(tag, cls, html){ var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function txt(tag, cls, t){ var e = document.createElement(tag); if (cls) e.className = cls; if (t != null) e.textContent = t; return e; }
+  function lsGet(k, d){ try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch(e){ return d; } }
+  function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+
+  /* Lernziele speichern: Browser, dazu Claude-Konto wenn verfügbar */
+  var done = lsGet("lernwebsite-goals", {}) || {};
+  var cloud = null;
+  function saveGoals(){
+    lsSet("lernwebsite-goals", done);
+    if (cloud) cloud.set({goals: done, updatedAt: Date.now()}).catch(function(){});
+  }
+  if (window.claude && typeof window.claude.use === "function"){
+    Promise.all([window.claude.use("db"), window.claude.use("user")]).then(function(r){
+      var db = r[0], u = r[1]; if (!db || !u) return;
+      return u.id().then(function(id){
+        if (!id) return;
+        var ref = db.collection("data/users/" + id).doc("goals");
+        return ref.get().then(function(snap){
+          var d = snap.exists ? snap.data() : null, g = d && d.goals ? d.goals : {}, changed = false;
+          Object.keys(g).forEach(function(t){
+            var a = done[t] || [];
+            (g[t] || []).forEach(function(i){ if (a.indexOf(i) < 0){ a.push(i); changed = true; } });
+            done[t] = a;
+          });
+          cloud = ref;
+          if (changed){ lsSet("lernwebsite-goals", done); syncAll(); }
+          if (Object.keys(done).length) saveGoals();
+        });
+      });
+    }).catch(function(){});
+  }
+  function isDone(t, i){ return (done[t] || []).indexOf(i) >= 0; }
+  function setDone(t, i, on){
+    var a = (done[t] || []).filter(function(x){ return x !== i; });
+    if (on) a.push(i);
+    done[t] = a; saveGoals(); syncAll();
+  }
+  function progress(t){
+    var G = GOALS[t]; if (!G) return null;
+    var n = 0; G.items.forEach(function(_, i){ if (isDone(t, i)) n++; });
+    return {n: n, max: G.items.length};
+  }
+
+  var PAGES = {};
+
+  function build(v){
+    var t = v.getAttribute("data-topic"), T = SITE.TOP[t] || {}, main = v.querySelector("main");
+    if (!main) return;
+    var P = PAGES[t] = {v: v, t: t, chaps: [], tab: "lernen"};
+    v.classList.add("ld");
+
+    // Kopf: nur Titel und Tabs
+    var hero = v.querySelector("header.hero"), h1 = hero && hero.querySelector("h1");
+    if (h1 && T.title) h1.textContent = T.title;
+    var sn = v.querySelector(".secnav"); if (sn && sn.parentNode) sn.parentNode.hidden = true;
+    var og = main.querySelector(".ovgrid"); if (og) og.hidden = true;
+
+    var exam = main.querySelector(".exam-start");
+    var tabs = el("div", "ld-tabs"); tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", "Bereich");
+    var TABS = [["lernen","Lernen"],["ueben","Üben"]]; if (exam) TABS.push(["pruefung","Prüfung"]);
+    P.tabBtns = {};
+    TABS.forEach(function(x){
+      var b = txt("button", "", x[1]); b.type = "button"; b.setAttribute("role", "tab");
+      b.addEventListener("click", function(){ setTab(t, x[0], false); });
+      tabs.appendChild(b); P.tabBtns[x[0]] = b;
+    });
+    (hero ? hero.querySelector(".wrap") : main).appendChild(tabs);
+
+    // Bereiche
+    var pL = el("div", "ld-panel"), pU = el("div", "ld-panel"), pP = exam ? el("div", "ld-panel") : null;
+    P.panels = {lernen: pL, ueben: pU}; if (pP) P.panels.pruefung = pP;
+
+    var secs = [].slice.call(main.querySelectorAll(":scope > section.topic"));
+    var chapSecs = secs.filter(function(s){ return !s.classList.contains("test"); });
+    var testSecs = secs.filter(function(s){ return s.classList.contains("test"); });
+    var mainTip = [].slice.call(main.querySelectorAll(":scope > .tip"));
+
+    // Lernziele
+    var G = GOALS[t];
+    if (G){
+      var gd = el("details", "ld-goals"); if (window.innerWidth >= 760) gd.open = true;
+      var sm = el("summary", "");
+      sm.appendChild(txt("span", "ld-gt", "Lernziele"));
+      var cnt = txt("span", "ld-gc", ""); sm.appendChild(cnt);
+      var bar = el("span", "ld-bar", "<i></i>"); sm.appendChild(bar);
+      gd.appendChild(sm);
+      var intro = txt("div", "ld-gi", "Ich kann …"); if (G.own) intro.appendChild(txt("span", "ld-own", "selbst formuliert"));
+      gd.appendChild(intro);
+      var ul = el("ul", "ld-gl");
+      P.goalBoxes = [];
+      G.items.forEach(function(g, i){
+        var li = el("li", ""), lab = el("label", ""), cb = el("input", ""); cb.type = "checkbox";
+        cb.addEventListener("change", function(){ setDone(t, i, cb.checked); });
+        lab.appendChild(cb); lab.appendChild(txt("span", "", g[0])); li.appendChild(lab);
+        var ci = chapSecs.map(function(s){ return s.id; }).indexOf(g[1]);
+        if (ci >= 0){
+          var go = txt("button", "ld-gk", "Kap. " + (ci + 1)); go.type = "button";
+          go.setAttribute("aria-label", "Zu Kapitel " + (ci + 1));
+          go.addEventListener("click", function(){ showChap(t, ci, false); });
+          li.appendChild(go);
+        }
+        ul.appendChild(li); P.goalBoxes.push(cb);
+      });
+      gd.appendChild(ul);
+      P.goalCount = cnt; P.goalBar = bar.firstChild;
+      pL.appendChild(gd);
+    }
+
+    // Kapitelleiste
+    var chips = el("div", "ld-chips"); chips.setAttribute("aria-label", "Kapitel");
+    pL.appendChild(chips);
+    var holder = el("div", "ld-chapters"); pL.appendChild(holder);
+    var foot = el("div", "ld-foot"); pL.appendChild(foot);
+
+    // Üben: Kapitelwahl
+    var urow = el("div", "ld-urow"), ulab = txt("label", "", "Kapitel"), usel = el("select", "");
+    usel.id = "ldsel-" + t; ulab.setAttribute("for", usel.id);
+    urow.appendChild(ulab); urow.appendChild(usel); pU.appendChild(urow);
+    var tasksBox = el("div", "ld-tasks"); pU.appendChild(tasksBox);
+    P.sel = usel; P.tasks = [];
+
+    chapSecs.forEach(function(s, i){
+      var head = s.querySelector(".topic-head"), h2 = head && head.querySelector("h2");
+      var name = h2 ? h2.textContent.trim() : "Kapitel " + (i + 1);
+      s.classList.add("ld-chap");
+      if (head){
+        var code = head.querySelector(".code"); if (code) code.hidden = true;
+        var kn = txt("span", "ld-kn", "Kapitel " + (i + 1));
+        head.insertBefore(kn, head.firstChild);
+      }
+      // Aufgaben nach Üben
+      [].slice.call(s.querySelectorAll(".task")).forEach(function(tk){
+        tk.setAttribute("data-chap", i); tasksBox.appendChild(tk); P.tasks.push(tk);
+      });
+      // Mehr dazu: jede Zwischenüberschrift zum Aufklappen
+      var kids = [].slice.call(s.children), firstH3 = -1;
+      kids.forEach(function(k, j){ if (firstH3 < 0 && k.tagName === "H3") firstH3 = j; });
+      if (KEY[s.id] && firstH3 >= 0){
+        var cur = null;
+        kids.slice(firstH3).forEach(function(k){
+          if (k.tagName === "H3"){
+            cur = el("details", "ld-more");
+            var su = el("summary", ""); k.removeAttribute("style"); su.appendChild(k); cur.appendChild(su);
+            cur.appendChild(el("div", "ld-mb"));
+            s.appendChild(cur);
+          } else if (cur){ cur.lastChild.appendChild(k); }
+        });
+      }
+      // Das Wichtigste
+      if (KEY[s.id]){
+        var kb = el("div", "ld-key");
+        kb.appendChild(txt("div", "ld-kt", "Das Wichtigste"));
+        var kl = el("ul", "");
+        KEY[s.id].forEach(function(p){ kl.appendChild(el("li", "", p)); });
+        kb.appendChild(kl);
+        if (head && head.nextSibling) s.insertBefore(kb, head.nextSibling); else s.appendChild(kb);
+      }
+      holder.appendChild(s);
+      var c = el("button", "ld-chip"); c.type = "button";
+      c.appendChild(txt("span", "ld-cn", String(i + 1))); c.appendChild(txt("span", "", name));
+      c.addEventListener("click", function(){ showChap(t, i, false); });
+      chips.appendChild(c);
+      P.chaps.push({sec: s, name: name, chip: c, id: s.id});
+      var hasTask = s.id && P.tasks.some(function(tk){ return +tk.getAttribute("data-chap") === i; });
+      if (hasTask){ var o = txt("option", "", (i + 1) + " · " + name); o.value = i; usel.appendChild(o); }
+    });
+    if (usel.options.length > 1){ var all = txt("option", "", "Alle Kapitel"); all.value = "all"; usel.appendChild(all); }
+    if (!usel.options.length) urow.hidden = true;
+    usel.addEventListener("change", function(){ showTask(t, usel.value); });
+
+    testSecs.forEach(function(s){ pU.appendChild(s); });
+    if (pP){ mainTip.forEach(function(x){ pP.appendChild(x); }); pP.appendChild(exam); }
+    else mainTip.forEach(function(x){ pU.insertBefore(x, urow); });
+
+    main.appendChild(pL); main.appendChild(pU); if (pP) main.appendChild(pP);
+
+    var saved = lsGet("lernwebsite-chap-" + t, 0);
+    P.cur = (typeof saved === "number" && saved >= 0 && saved < P.chaps.length) ? saved : 0;
+    P.foot = foot;
+    setTab(t, "lernen", false); showChap(t, P.cur, false); syncGoals(t);
+  }
+
+  function setTab(t, name, scroll){
+    var P = PAGES[t]; if (!P || !P.panels[name]) return;
+    P.tab = name;
+    Object.keys(P.panels).forEach(function(k){
+      P.panels[k].hidden = (k !== name);
+      var b = P.tabBtns[k]; b.setAttribute("aria-selected", k === name ? "true" : "false");
+    });
+    if (name === "ueben"){
+      var has = [].slice.call(P.sel.options).some(function(o){ return o.value == P.cur; });
+      if (P.sel.value !== "all" && has) P.sel.value = String(P.cur);
+      showTask(t, P.sel.value);
+    }
+    if (scroll) top(P);
+  }
+  function showTask(t, val){
+    var P = PAGES[t];
+    P.tasks.forEach(function(tk){ tk.hidden = !(val === "all" || tk.getAttribute("data-chap") === String(val)); });
+  }
+  function top(P){
+    var y = P.v.querySelector(".ld-tabs").getBoundingClientRect().top + window.pageYOffset - 80;
+    if (window.pageYOffset > y) window.scrollTo({top: Math.max(0, y), behavior: "smooth"});
+  }
+  function showChap(t, i, scroll){
+    var P = PAGES[t]; if (!P || !P.chaps[i]) return;
+    if (P.tab !== "lernen") setTab(t, "lernen", false);
+    P.cur = i; lsSet("lernwebsite-chap-" + t, i);
+    P.chaps.forEach(function(c, j){
+      c.sec.hidden = (j !== i);
+      c.chip.classList.toggle("on", j === i);
+      if (j === i) c.chip.setAttribute("aria-current", "true"); else c.chip.removeAttribute("aria-current");
+    });
+    var f = P.foot; f.textContent = "";
+    if (i > 0){
+      var pb = txt("button", "ld-prev", "← Kapitel " + i); pb.type = "button";
+      pb.addEventListener("click", function(){ showChap(t, i - 1, true); }); f.appendChild(pb);
+    } else f.appendChild(el("span", ""));
+    var nb;
+    if (i < P.chaps.length - 1){
+      nb = txt("button", "ld-next", "Nächstes Kapitel: " + P.chaps[i + 1].name + " →");
+      nb.addEventListener("click", function(){ showChap(t, i + 1, true); });
+    } else {
+      nb = txt("button", "ld-next", "Weiter zum Üben →");
+      nb.addEventListener("click", function(){ setTab(t, "ueben", true); });
+    }
+    nb.type = "button"; f.appendChild(nb);
+    var ch = P.chaps[i].chip; if (ch.scrollIntoView && ch.parentNode.scrollWidth > ch.parentNode.clientWidth) ch.parentNode.scrollLeft = ch.offsetLeft - 16;
+    if (scroll) top(P);
+  }
+
+  function syncGoals(t){
+    var P = PAGES[t], G = GOALS[t]; if (!P || !G || !P.goalBoxes) return;
+    var pr = progress(t);
+    P.goalBoxes.forEach(function(cb, i){ cb.checked = isDone(t, i); cb.closest("li").classList.toggle("ok", cb.checked); });
+    P.goalCount.textContent = pr.n + " von " + pr.max;
+    P.goalBar.style.width = (pr.max ? Math.round(pr.n / pr.max * 100) : 0) + "%";
+    P.chaps.forEach(function(c){
+      var mine = []; G.items.forEach(function(g, i){ if (g[1] === c.id) mine.push(i); });
+      c.chip.classList.toggle("ok", mine.length > 0 && mine.every(function(i){ return isDone(t, i); }));
+    });
+  }
+  function syncAll(){ Object.keys(PAGES).forEach(syncGoals); refresh(); }
+
+  // Fortschritt auf den Themenkarten
+  function refresh(){
+    document.querySelectorAll("a.tcard2").forEach(function(a){
+      var t = (a.getAttribute("href") || "").replace(/^#/, ""), pr = progress(t);
+      var pg = a.querySelector(".ld-pg");
+      if (!pr){ if (pg) pg.remove(); return; }
+      if (!pg){ pg = el("span", "ld-pg", "<span class=\"ld-bar\"><i></i></span><span class=\"ld-pn\"></span>"); a.appendChild(pg); }
+      pg.querySelector("i").style.width = Math.round(pr.n / pr.max * 100) + "%";
+      pg.querySelector(".ld-pn").textContent = pr.n + "/" + pr.max;
+      pg.setAttribute("aria-label", pr.n + " von " + pr.max + " Lernzielen");
+      a.classList.toggle("ld-done", pr.n === pr.max);
+    });
+  }
+  window.ldRefresh = refresh;
+
+  // Suche: Treffer sichtbar machen
+  window.ldReveal = function(node){
+    if (!node || !node.closest) return;
+    var v = node.closest(".topicview"); if (!v) return;
+    var P = PAGES[v.getAttribute("data-topic")]; if (!P) return;
+    var tab = "lernen";
+    Object.keys(P.panels).forEach(function(k){ if (P.panels[k].contains(node)) tab = k; });
+    if (tab === "lernen"){
+      for (var i = 0; i < P.chaps.length; i++) if (P.chaps[i].sec.contains(node)){ showChap(P.t, i, false); break; }
+    } else setTab(P.t, tab, false);
+    var d = node.closest("details.ld-more"); if (d) d.open = true;
+    var tk = node.closest(".task"); if (tk && tk.hidden){ P.sel.value = tk.getAttribute("data-chap"); showTask(P.t, P.sel.value); }
+  };
+
+
+  // Seitenleiste ein- und ausklappen (Laptop)
+  (function(){
+    var root = document.documentElement, side = document.querySelector(".side"); if (!side) return;
+    var b = document.createElement("button"); b.type = "button"; b.className = "side-toggle";
+    b.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M9 4v16"></path></svg>';
+    function sync(){
+      var off = root.classList.contains("side-off");
+      var l = off ? "Seitenleiste öffnen" : "Seitenleiste schliessen";
+      b.setAttribute("aria-label", l); b.title = l; b.setAttribute("aria-pressed", off ? "true" : "false");
+    }
+    try { if (localStorage.getItem("lernwebsite-side") === "off") root.classList.add("side-off"); } catch(e){}
+    b.addEventListener("click", function(){
+      var off = !root.classList.contains("side-off");
+      root.classList.toggle("side-off", off);
+      try { localStorage.setItem("lernwebsite-side", off ? "off" : "on"); } catch(e){}
+      sync();
+    });
+    sync(); document.body.appendChild(b);
+  })();
+
+  document.querySelectorAll(".topicview").forEach(function(v){ try { build(v); } catch(e){ if (window.console) console.error("Aufbau", v.id, e); } });
+  refresh();
 })();
 </script>
 </body>
